@@ -1,1 +1,1 @@
-All airframe specific configurations (for the ovgu copter) are done in conf/airframes/ovgu/$Airframe.xml (in case there will be different versions for the copter.
+All airframe specific configurations (for the ovgu copter) are done in conf/airframes/ovgu/$Airframe.xml (in case there will be different versions for the copter).
