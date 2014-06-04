@@ -14,3 +14,4 @@ v2:
 * 1xTCS34725 RGB-color sensor on adafruit breakout board ([Datasheet](https://www.adafruit.com/datasheets/TCS34725.pdf))
   * I2C address: 0x29
 * 1x PX4FLOW ([Datasheet](http://pixhawk.org/_media/modules/px4flow-manual-v1.3.pdf))
+  * [Developer Guide](http://pixhawk.org/dev/px4flow)
