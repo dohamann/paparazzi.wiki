@@ -1,4 +1,4 @@
-- [X] master
+- [x] master
 - [ ] height-control
 - [ ] kalman-system-validation
 - [ ] flow_nav
@@ -6,7 +6,7 @@
 - [ ] nav_module_finken
 - [ ] π
 - [ ] sonar_array
-- [ ] rgb-sensor-apfohl
+- [x] rgb-sensor-apfohl
 - [ ] flugschule
 - [ ] flow_test
 - [ ] sonar_i2c
