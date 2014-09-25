@@ -1,13 +1,13 @@
 - [x] master
-- [ ] height-control
-- [ ] kalman-system-validation
+- [x] height-control
+- [x] kalman-system-validation
 - [ ] flow_nav
 - [ ] sonar-filter
 - [ ] nav_module_finken
 - [ ] π
 - [ ] sonar_array
 - [x] rgb-sensor-apfohl
-- [ ] flugschule
+- [x] flugschule
 - [ ] flow_test
 - [ ] sonar_i2c
 - [ ] lia_udev
