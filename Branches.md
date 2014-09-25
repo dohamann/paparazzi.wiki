@@ -2,7 +2,7 @@
 - [x] height-control
 - [x] kalman-system-validation
 - [ ] flow_nav
-- [ ] sonar-filter
+- [x] sonar-filter
 - [ ] nav_module_finken
 - [ ] π
 - [ ] sonar_array
