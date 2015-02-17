@@ -1,6 +1,6 @@
 # Sonar Array Test Serie
 
-![Sonar Test graph](http://picload.org/image/cpalocd/sonar_array.png)
+![Sonar Test graph](http://picload.org/image/cpalcac/sonar_array.png)
 
 ## Test Scenario 
 
