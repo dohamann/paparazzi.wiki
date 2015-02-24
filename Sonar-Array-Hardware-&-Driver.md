@@ -1,9 +1,8 @@
 The Order and Assignment of the Sonars should always be (clockwise starting with Front)
-
-1 Front 0x71
-2 Right 0x72
-3 Back  0x73
-4 Left  0x74
+1. Front 0x71 
+2. Right 0x72 
+3. Back  0x73 
+4. Left  0x74 
 
 they are usually set in conf/modules/sonar_array_i2c.xml like this
 
