@@ -15,3 +15,5 @@ v2:
   * I2C address: 0x29
 * 1x PX4FLOW ([Datasheet](http://pixhawk.org/_media/modules/px4flow-manual-v1.3.pdf))
   * [Developer Guide](http://pixhawk.org/dev/px4flow)
+
+Paparazzi Lia-Controller <http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/CD00220364.pdf>
