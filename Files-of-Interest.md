@@ -4,7 +4,10 @@ You will mostly modify flightplan and system-model
 
 ## Config
 * conf/airframes/ovgu/quadrotor_lia_ovgu.xml
+  - in the teststand use teststand.xml
+  - the copter will not be able to fly with the teststand config!
 * conf/flightplans/ovgu_sonar.xml
+  - ovgu_test_height_control.xml - flightplan for teststand
 * conf/telemetry/ultrasound_rotorcraft.xml / conf/messages.xml
 * conf/modules (module configs)
 
