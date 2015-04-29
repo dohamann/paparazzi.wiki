@@ -20,3 +20,7 @@ Use the Remote-Controller to bring the copter into the right mode:
 6. Land/Crash the copter – **use the kill-switch to disable the copter**
 
 Check the battery voltage during operation. If it goes below 6.0V the battery is damaged and should not be charged again – it might start to burn/explode otherwise!
+
+## Batteries
+
+We use 2-Cell Lithium-Polymer-Batteries. It is important to honor the Voltage limits for the battery: 6.0V to 8.4V. To charge the batteries use the battery-charger in the lab and make sure to use the balance-mode, to set it to LiPo and to use 2S. Don't charge with more than 1Amp, otherwise the batteries will degrade faster than normally (or explode, if you overdo it).
