@@ -10,3 +10,7 @@ http://wiki.paparazziuav.org/wiki/Main_Page
 
 [[Airframe Configuration]]
 
+# Quadrocopter
+
+<a href="https://github.com/dohamann/paparazzi/wiki/Quadrocopter-starten"> Quadrocopter starten <a>
+
