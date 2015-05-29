@@ -6,4 +6,4 @@
 
 <a href="https://github.com/dohamann/paparazzi/wiki/Tisch-30-cm"> Tisch 30 cm</a>
 
-<a hfef="https://github.com/dohamann/paparazzi/wiki/Tisch-50-cm"> Tisch 50 cm</a>
+<a href="https://github.com/dohamann/paparazzi/wiki/Tisch-50-cm"> Tisch 50 cm</a>
