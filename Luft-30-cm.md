@@ -1,0 +1,167 @@
+<style type="text/css">
+	table.tableizer-table {
+	border: 1px solid #CCC; font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+} 
+.tableizer-table td {
+	padding: 4px;
+	margin: 3px;
+	border: 1px solid #ccc;
+}
+.tableizer-table th {
+	background-color: #104E8B; 
+	color: #FFF;
+	font-weight: bold;
+}
+</style><table class="tableizer-table">
+<tr class="tableizer-firstrow"><th>Nummer</th><th>Modul</th><th>Messwerte</th></tr>
+ <tr><td>1084909</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.488366</td></tr>
+ <tr><td>1085668</td><td>FINKEN_SENSOR_MODEL</td><td>53</td></tr>
+ <tr><td>1086549</td><td>FINKEN_SENSOR_MODEL</td><td>48</td></tr>
+ <tr><td>1087510</td><td>FINKEN_SENSOR_MODEL</td><td>44</td></tr>
+ <tr><td>1088109</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.487366</td></tr>
+ <tr><td>1088350</td><td>FINKEN_SENSOR_MODEL</td><td>38</td></tr>
+ <tr><td>1089268</td><td>FINKEN_SENSOR_MODEL</td><td>33</td></tr>
+ <tr><td>1090148</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1091149</td><td>FINKEN_SENSOR_MODEL</td><td>26</td></tr>
+ <tr><td>1091308</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.488486</td></tr>
+ <tr><td>1091949</td><td>FINKEN_SENSOR_MODEL</td><td>31</td></tr>
+ <tr><td>1092830</td><td>FINKEN_SENSOR_MODEL</td><td>32</td></tr>
+ <tr><td>1093788</td><td>FINKEN_SENSOR_MODEL</td><td>33</td></tr>
+ <tr><td>1094509</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.489406</td></tr>
+ <tr><td>1094669</td><td>FINKEN_SENSOR_MODEL</td><td>32</td></tr>
+ <tr><td>1095628</td><td>FINKEN_SENSOR_MODEL</td><td>30</td></tr>
+ <tr><td>1096430</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1097309</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1097788</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.489326</td></tr>
+ <tr><td>1098268</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1099110</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1100030</td><td>FINKEN_SENSOR_MODEL</td><td>27</td></tr>
+ <tr><td>1100949</td><td>FINKEN_SENSOR_MODEL</td><td>25</td></tr>
+ <tr><td>1100988</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.488166</td></tr>
+ <tr><td>1101869</td><td>FINKEN_SENSOR_MODEL</td><td>25</td></tr>
+ <tr><td>1103630</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1104109</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.487392</td></tr>
+ <tr><td>1104510</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1105509</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1106310</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1107309</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1107310</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.488859</td></tr>
+ <tr><td>1108110</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1108992</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1109910</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1110509</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.49626</td></tr>
+ <tr><td>1110790</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1111751</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1112590</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1113548</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1113788</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.51177</td></tr>
+ <tr><td>1114389</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1115310</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1116269</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1116908</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.51217</td></tr>
+ <tr><td>1117108</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1118028</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1118908</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1119830</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1120109</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.537613</td></tr>
+ <tr><td>1120788</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1121590</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1122510</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1123309</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.539851</td></tr>
+ <tr><td>1123390</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1124308</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1125228</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1126069</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1126550</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.545694</td></tr>
+ <tr><td>1127028</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1127868</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1128788</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1129669</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1129789</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.551537</td></tr>
+ <tr><td>1130588</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1131589</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1132349</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1132948</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.568906</td></tr>
+ <tr><td>1133269</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1134228</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1135069</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1136108</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1136109</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.575618</td></tr>
+ <tr><td>1136869</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1137790</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1138668</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1139310</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.584785</td></tr>
+ <tr><td>1139550</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1140509</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1141349</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1142268</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1142509</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.608468</td></tr>
+ <tr><td>1143149</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1144030</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1145069</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1145748</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.607429</td></tr>
+ <tr><td>1145869</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1146749</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1147629</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1148550</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1148908</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.625297</td></tr>
+ <tr><td>1149429</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1150349</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1151268</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1152148</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.630539</td></tr>
+ <tr><td>1152149</td><td>FINKEN_SENSOR_MODEL</td><td>31</td></tr>
+ <tr><td>1153069</td><td>FINKEN_SENSOR_MODEL</td><td>47</td></tr>
+ <tr><td>1153909</td><td>FINKEN_SENSOR_MODEL</td><td>59</td></tr>
+ <tr><td>1154868</td><td>FINKEN_SENSOR_MODEL</td><td>56</td></tr>
+ <tr><td>1155309</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.636101</td></tr>
+ <tr><td>1155789</td><td>FINKEN_SENSOR_MODEL</td><td>48</td></tr>
+ <tr><td>1156711</td><td>FINKEN_SENSOR_MODEL</td><td>33</td></tr>
+ <tr><td>1157510</td><td>FINKEN_SENSOR_MODEL</td><td>23</td></tr>
+ <tr><td>1158429</td><td>FINKEN_SENSOR_MODEL</td><td>27</td></tr>
+ <tr><td>1158548</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.630858</td></tr>
+ <tr><td>1159309</td><td>FINKEN_SENSOR_MODEL</td><td>43</td></tr>
+ <tr><td>1160310</td><td>FINKEN_SENSOR_MODEL</td><td>53</td></tr>
+ <tr><td>1161110</td><td>FINKEN_SENSOR_MODEL</td><td>37</td></tr>
+ <tr><td>1161749</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.622444</td></tr>
+ <tr><td>1162028</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1162988</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1163828</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1164750</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1164949</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.607615</td></tr>
+ <tr><td>1165628</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1166509</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1167389</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1168149</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.607175</td></tr>
+ <tr><td>1168309</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1169268</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1170109</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1170990</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1171308</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.568728</td></tr>
+ <tr><td>1171908</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1172790</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1173753</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1174549</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.54598</td></tr>
+ <tr><td>1174589</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1175509</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1176429</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1177270</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1177748</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.533188</td></tr>
+ <tr><td>1178189</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1179070</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1179990</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1180869</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1180908</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.526813</td></tr>
+ <tr><td>1181869</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1182709</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1183588</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1184109</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.526759</td></tr>
+ <tr><td>1184510</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1185389</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1186309</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1187149</td><td>FINKEN_SENSOR_MODEL</td><td>29</td></tr>
+ <tr><td>1187349</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.518718</td></tr>
+ <tr><td>1188069</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1188990</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
+ <tr><td>1189869</td><td>FINKEN_SENSOR_MODEL</td><td>27</td></tr>
+</table>
