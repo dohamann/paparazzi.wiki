@@ -6,9 +6,10 @@ http://wiki.paparazziuav.org/wiki/Main_Page
 
 [[Sensors]]
 
+<a href="https://github.com/dohamann/paparazzi/wiki/Evaluation-of-the-ultrasonic-sensor"> Evaluation-of-the-ultrasonic-sensor </a>
+
 # Airframe
 
-<a href="https://github.com/dohamann/paparazzi/wiki/Evaluation-of-the-ultrasonic-sensor"> Evaluation-of-the-ultrasonic-sensor </a>
 
 [[Airframe Configuration]]
 
