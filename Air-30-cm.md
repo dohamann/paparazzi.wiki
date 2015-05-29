@@ -15,6 +15,7 @@
 }
 </style><table class="tableizer-table">
 <tr class="tableizer-firstrow"><th>Nummer</th><th>Modul</th><th>Messwerte</th></tr>
+ <tr><td>1091308</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.488486</td></tr>
  <tr><td>1091949</td><td>FINKEN_SENSOR_MODEL</td><td>31</td></tr>
  <tr><td>1092830</td><td>FINKEN_SENSOR_MODEL</td><td>32</td></tr>
  <tr><td>1093788</td><td>FINKEN_SENSOR_MODEL</td><td>33</td></tr>
