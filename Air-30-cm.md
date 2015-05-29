@@ -15,16 +15,6 @@
 }
 </style><table class="tableizer-table">
 <tr class="tableizer-firstrow"><th>Nummer</th><th>Modul</th><th>Messwerte</th></tr>
- <tr><td>1084909</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.488366</td></tr>
- <tr><td>1085668</td><td>FINKEN_SENSOR_MODEL</td><td>53</td></tr>
- <tr><td>1086549</td><td>FINKEN_SENSOR_MODEL</td><td>48</td></tr>
- <tr><td>1087510</td><td>FINKEN_SENSOR_MODEL</td><td>44</td></tr>
- <tr><td>1088109</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.487366</td></tr>
- <tr><td>1088350</td><td>FINKEN_SENSOR_MODEL</td><td>38</td></tr>
- <tr><td>1089268</td><td>FINKEN_SENSOR_MODEL</td><td>33</td></tr>
- <tr><td>1090148</td><td>FINKEN_SENSOR_MODEL</td><td>28</td></tr>
- <tr><td>1091149</td><td>FINKEN_SENSOR_MODEL</td><td>26</td></tr>
- <tr><td>1091308</td><td>FINKEN_ACTUATORS_MODEL</td><td>0.488486</td></tr>
  <tr><td>1091949</td><td>FINKEN_SENSOR_MODEL</td><td>31</td></tr>
  <tr><td>1092830</td><td>FINKEN_SENSOR_MODEL</td><td>32</td></tr>
  <tr><td>1093788</td><td>FINKEN_SENSOR_MODEL</td><td>33</td></tr>
