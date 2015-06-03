@@ -1,3 +1,15 @@
+= static deviation =
+
+In best case scenarios, the sensors would always measure about 3 cm less then expected. E.g. real distance 50 cm, measured distance 27 cm. This could vary for about 1 cm.
+
+= measurement angle = 
+
+In all measured distances, the sonar was able to identify obstacles as far as 20 cm (?) to the left and right of the sensor.
+
+It seems, as if sonar waves only return after hitting an obstacle at 90°, which was possible with angles at about 40°.
+
+= Influence by rotor =
+
 On the following linked pages the readings for the ultrasonic sensors can be found.
 The goal of these tests is to know, in how far the rotors have influence on the ultrasonic sensors.
 The modul "FINKEN_ACTUATORS_MODEL" shows the thrust and the modul "FINKEN_SENSOR_MODEL" shows the "distance_d_front", the measurement of the front ultrasonic sensor.
