@@ -1,4 +1,4 @@
-= static deviation =
+# static deviation
 
 In best case scenarios, the sensors would always measure about 3 cm less then expected. E.g. real distance 50 cm, measured distance 27 cm. This could vary for about 1 cm.
 
