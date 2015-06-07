@@ -5,7 +5,7 @@
 [Download](https://github.com/dohamann/paparazzi/blob/master/utilitiesFun.lua) **utilitiesFun.lua** in the newly created directory. This will make the script file globally accessible.  
 [Download](https://github.com/dohamann/paparazzi/blob/master/SingleWall.ttt) **singleWall.ttt** - this is the scene setting used for simulation purposes.
 
-Open v-rep either by running the .exe (Windows) or by calling ./v-rep.sh (in case you are using Linux).  
+Open v-rep either by running the .exe (Windows) or by calling ./vrep.sh (in case you are using Linux).  
 Go to File > Open scene... and load singleWall.ttt
 
 **Note**: v-rep runs significantly better on UNIX.
