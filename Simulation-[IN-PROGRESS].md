@@ -2,8 +2,8 @@
 
 ## Set up v-rep
 [Download](http://www.coppeliarobotics.com/downloads.html) the v-rep archive and unzip it.  
-[Download](https://github.com/dohamann/paparazzi/blob/master/utilitiesFun.lua) **utilitiesFun.lua** in the newly created directory. This will make the script file globally accessible.  
-[Download](https://github.com/dohamann/paparazzi/blob/master/SingleWall.ttt) **singleWall.ttt** - this is the scene setting used for simulation purposes.
+[Download](https://github.com/dohamann/paparazzi/blob/master/sim/utilitiesFun.lua) **utilitiesFun.lua** in the newly created directory. This will make the script file globally accessible from all scenes.  
+[Download](https://github.com/dohamann/paparazzi/blob/master/sim/SingleWall.ttt) **singleWall.ttt** - this is the scene setting used for simulation purposes.
 
 Open v-rep either by running the .exe (Windows) or by calling ./vrep.sh (in case you are using Linux).  
 Go to File > Open scene... and load singleWall.ttt
