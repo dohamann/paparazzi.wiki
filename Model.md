@@ -37,9 +37,9 @@ The same holds for y-axis.
 In certain cases it is desirable to limit the possible output range of a PID controller. E.g, limit the throttle correction from -30 to 30, as higher values may be harmful to the motors.  
 This may cause an [integral windup](https://en.wikipedia.org/wiki/Integral_windup) if the controller uses I-component. Therefore we should introduce a method to sent boundaries for output values which automatically resets the I-coefficient to 0.  
 Another point of consideration are derivatives. If the output function is clipped, e.g  
-..        min, if x < min  
+......  min, if x < min  
 f(x) =  x, if min <= x < max  
-..        max, if max <= x  
+......  max, if max <= x  
 then it has no derivative in the points x = min and x = max. Instead of clipping, we should approximate via a sigmoid function.  
 
 2. Decimal point arithmetic  
