@@ -1,0 +1,36 @@
+# Model
+
+## Variables and definitions
+
+This model is based on three dimensions and all terms and definitions will be introduced according to them.  
+**x**-axis:  
+Corresponding angle: **pitch (alpha)**  
+Corresponding directions: **front, back** (positive pitch yields acceleration towards front)  
+**y**-axis:  
+Corresponding angle: **roll (beta)**  
+Corresponding directions: **right, left** (positive roll yields acceleration towards right)  
+**z**-axis:  
+Corresponding angle: **yaw (gamma)**  
+Corresponding directions: **up, down**
+
+## Task simplification
+
+The quadcopter will maintain a constant height. Therefore motors should generate such force F, that its z-component should be equal to the gravitational force.  
+F_z = G
+a_z * m = g * m  
+**a_z = g**
+Let tanA = tan(pitch) and tanB = tan(roll), then:  
+x-axis: **a_x = a_z * tanA = g * tanA**  
+y-axis: **a_y = a_z * tanB = g * tanB**  
+Therefore, as long as the robot maintains constant height, we can manipulate acceleration in x and y directly by pitch and roll. This allows the flight control to be divided in two significantly simpler tasks:  
+1. Vertical control  
+This task can be solved via simple PID (or PD) controller: adjust throttle according to the difference between current and desired height.
+2. Planar (x,y) control   
+Since a_x = g * tanA, we have a simple linear dependency (assume g is constant). Therefore it is possible to control the finken's behavior on the x-axis with a PID (or PD) controller.  
+The same holds for y-axis.
+
+
+
+
+
+
