@@ -1,4 +1,4 @@
-**[Project]: "Introduction of the Projekt"**
+**[Project][Introduction of the Projekt]**
 * [[]]
 * [[]]
 * [[]]
