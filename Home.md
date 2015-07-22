@@ -8,10 +8,10 @@ Welcome to .....
 
 #Quick navigation
 
-| Project| Approach |Problem|Future Work|Media|related link|
+| Project| Approach |Problem|Future Work|related link|
 |:------:|:--------:|:-----:|:-----:|:-----:|:-----:|
-|[[Project]]|[[Approach ]]|[[ Problem]] | [[Future Work]]| [[Media]]| [[Related Link]]|
-|Introducing the project| Introducing the approach |Problem |Future work | media|related link|
+|[[Project]]|[[Approach ]]|[[ Problem]] | [[Future Work]]| [[Related Link]]|
+|Introducing the project| Introducing the approach |Problem |Future work |related link|
 
 
 
