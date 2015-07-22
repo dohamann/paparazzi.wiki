@@ -1,34 +1,35 @@
-**[Project](Introduction of the Projekt)**
+**[Introduction of the Projekt](Project)**
 * [[]]
 * [[]]
 * [[]]
 * [[]]
 
-**Approach**
+**[[Approach]]**
 
 * [[]]
 * [[]]
 
-
-**Problem**
-
-* [[]]
-* [[]]
-* [[]]
-* [[]]
-
-**Future work**
-
-* [[]]
-* [[]]
-
-**Media**
+**[[Concept]]**
 
 * [[]]
 * [[]]
 * [[]]
 
-**Related Link**
+**[[Problem]]**
+
+* [[]]
+* [[]]
+* [[]]
+* [[]]
+
+**[[Future work]]**
+
+* [[]]
+* [[]]
+
+
+
+**[[Related Link]]**
 
 * [[]]
 * [[]]
