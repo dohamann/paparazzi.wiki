@@ -21,7 +21,7 @@
 
 **[[Future work]]**
 
-* [[/Future work]]
+* [[https://github.com/dohamann/paparazzi/wiki/Future-Work]]
 * [[]]
 
 
