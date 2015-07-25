@@ -16,12 +16,12 @@
 * Ansätze um Unterpunkte zu verlinken
 * [[Problem|Sonar]]
 * [Take Off] (Problem^Take Off)
-* [[Problem/Frequent]] 
+* [Frequency](Problem#Frequency)  
 
 
 **[[Future work]]**
 
-* [[]]
+* [[/Future work]]
 * [[]]
 
 
