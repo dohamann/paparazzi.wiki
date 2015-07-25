@@ -21,7 +21,7 @@
 
 **[[Future work]]**
 
-* [[Any unresolved issues]](https://github.com/dohamann/paparazzi/wiki/Future-Work#stable-softer-flight-behavior)
+* [Any unresolved issues](Future work#Any unresolved issues)
 * [[]]
 
 
