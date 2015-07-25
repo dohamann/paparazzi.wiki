@@ -22,7 +22,7 @@
 **[[Future work]]**
 
 * [Any unresolved issues](Future work#Any unresolved issues)
-* [[]]
+* [Stable, softer flight behavior](Future work#Stable, softer flight behavior)
 
 
 
