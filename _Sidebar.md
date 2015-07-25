@@ -1,8 +1,5 @@
 **[Introduction of the Projekt](Project)**
-* [[]]
-* [[]]
-* [[]]
-* [[]]
+
 
 **[[Approach]]**
 
