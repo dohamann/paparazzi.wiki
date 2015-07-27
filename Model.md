@@ -28,7 +28,7 @@ pitch affects the x-component of acceleration (a_x), hence tan(pitch) can be mar
 The quadcopter will maintain a constant height. Therefore motors should generate such force F, that its z-component should be equal to the gravitational force.  
 F_z = G  
 a_z * m = g * m  
-**a_z = g**
+**a_z = g**  
 Let tanA = tan(pitch) and tanB = tan(roll), then:  
 x-axis: **a_x = a_z * tanA = g * tanA**  
 y-axis: **a_y = a_z * tanB = g * tanB**  
