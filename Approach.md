@@ -6,13 +6,14 @@
 
 For the following tests this sonar sensor was used
 * 4x Maxbotix I2CXL-MaxSonar-EZ0 (([Datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf)))
+
 ** I2C addresses: 0x71, 0x72, 0x73, 0x74
 
-## static deviation
+## Static deviation
 
 In best case scenarios, the sensors would always measure about 3 cm less then expected. E.g. real distance 50 cm, measured distance 27 cm. This could vary for about 1 cm.
 
-## measurement angle
+## Measurement angle
 
 In all measured distances, the sonar was able to identify obstacles as far as 20 cm (?) to the left and right of the sensor.
 
