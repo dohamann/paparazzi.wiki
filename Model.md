@@ -18,7 +18,7 @@ Corresponding directions: **up, down**
 ## Task simplification
 
 The quadcopter will maintain a constant height. Therefore motors should generate such force F, that its z-component should be equal to the gravitational force.  
-F_z = G
+F_z = G  
 a_z * m = g * m  
 **a_z = g**
 Let tanA = tan(pitch) and tanB = tan(roll), then:  
