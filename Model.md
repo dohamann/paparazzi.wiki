@@ -13,7 +13,15 @@ Corresponding angle: **roll (beta)**
 Corresponding directions: **right, left** (positive roll yields acceleration towards right)  
 **z**-axis:  
 Main angle: **yaw (gamma)**  
-Corresponding directions: **up, down**
+Corresponding directions: **up, down**  
+
+
+
+Pitch, roll and yaw are known as (respectively) alpha, beta and gamma. Therefore a simple naming scheme can be imposed on variables corresponding to triangular functions, e.g:  
+tan(pitch) = tan(alpha), or **tanA** for short (similarly: **sinA, cosA**).  
+In the same manner: **tanB, sinB, cosB** for roll.  
+Rotations along the main angles are directly related to the x-, y- and z-components of acceleration. Thus, the axes themselves can be used for naming variables, e.g:  
+pitch affects the x-component of acceleration (a_x), hence tan(pitch) can be marked as **tanX**.  
 
 ## Task simplification
 
