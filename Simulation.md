@@ -61,4 +61,4 @@ getAsInt() - returns an int from any float.
 getScaleCoeff() - centralized source of configuration. Returns what scaling should be applicable.  
 getScalePIDCoeff() - similar, regards only the p, i and d coefficients.  
 getAsIntScaled() - multiply the (float) feed by a scale. Then convert result to integer.  
-getRealValue() - the reverse operation: turn an integer value back to float. Adjustment is in accordanv  
+getRealValue() - the reverse operation: turn an integer value back to float, according to the scaling coefficients.   
