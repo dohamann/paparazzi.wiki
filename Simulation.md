@@ -54,3 +54,11 @@ proxyHandles and irHandle - store handles for the respective sensors.
 
 newPIDController(p, i, d, errorScaleCoeff, pidScaleCoeff) - constructor for PID controller. In order to avoid float arithmetic (which can be dangerously slow), two scaling coefficients are added: pidScaleCoeff is with regard to the p, i and d coefficients (e.g 0.6, 0.8, 0.4, which should be multiplied by 10 to convert to integers). In order to avoid rounding errors, errorScaleCoeff is used.  
 pS, iS, dS - scaled p, i and d coefficients.  
+setMinMax() - set mix and max to scaled boundaries. Also sets the integral to 0.  
+adjust() - evaluate a correction output based on a scaled up error and coefficients. The result is scaled down to avoid inconsistency.  
+getUpdateRateCoeff() - centralized source of configuration. Returns how many times the default update rate has to be slowed down.  
+getAsInt() - returns an int from any float.  
+getScaleCoeff() - centralized source of configuration. Returns what scaling should be applicable.  
+getScalePIDCoeff() - similar, regards only the p, i and d coefficients.  
+getAsIntScaled() - multiply the (float) feed by a scale. Then convert result to integer.  
+getRealValue() - the reverse operation: turn an integer value back to float. Adjustment is in accordanv  
