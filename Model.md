@@ -1,5 +1,3 @@
-# Model
-
 ## Variables and definitions
 
 This model is based on three dimensions and all terms and definitions will be introduced according to them.  
