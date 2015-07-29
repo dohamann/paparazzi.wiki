@@ -10,9 +10,8 @@ Welcome to .....
 
 | Project| Approach |Concept|Problem|Future Work|related link|
 |:------:|:--------:|:-----:|:-----:|:-----:|:-----:|
-|[[Project]]|[[Approach ]]|[[Concept]]|[[ Problem]] | [[Future Work]]| [[Related Link]]|
+|[[Project]]|[[Analysis of the sonar]]|[[Concept]]|[[ Problem]] | [[Future Work]]| [[Related Link]]|
 |Introducing the project| Introducing the approach |Concept |Problem |Future work |related link|
-
 
 
 
