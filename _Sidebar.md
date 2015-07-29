@@ -4,7 +4,7 @@
 
 **[[Simulation]]**
 
-**[[Approach]]**
+**[[Analysis of the sonar]]**
 
 **[[Concept]]**
 
