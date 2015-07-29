@@ -1,5 +1,3 @@
-# Analysis of the sonar
-
 For the following tests this sonar sensor was used
 * 4x Maxbotix I2CXL-MaxSonar-EZ0 (([Datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf)))
 
