@@ -1,4 +1,4 @@
-**[Introduction of the Projekt](Project)**
+**[[Home]]**
 
 **[[Model]]**
 
