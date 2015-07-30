@@ -3,11 +3,10 @@ As part of swarm intelligent software project, the task has been defined to deve
 
 #Quick navigation
 
-| Project| Approach |Concept|Problem|Future Work|related link|
+|Model|Simulation|Concept|Problem|Future Work|related link|
 |:------:|:--------:|:-----:|:-----:|:-----:|:-----:|
-|[[Project]]|[[Analysis of the sonar]]|[[Concept]]|[[ Problem]] | [[Future Work]]| [[Related Link]]|
+|[[Model]]|[[Simulation]]|[[Concept]]|[[ Problem]] | [[Future Work]]| [[Related Link]]|
 |Introducing the project| Introducing the approach |Concept |Problem |Future work |related link|
-
 
 
 
