@@ -10,11 +10,13 @@ As a part of swarm intelligent software project, the task has been defined to de
 
 
 #Table of contents
-+ [[Hardware]](#Hardware)
-+ [Mathematical Model](wiki/Model/#Task simplification)
-+ [Model](#Model)
-  + [Variables and definitions](#Variables and definitions)
-  + [Task simplification](#Task simplification)
++ [[Hardware]](wiki/Hardware)
++ [Mathematical Model](wiki/Model)
+  + Variables and definitions
+  + Task simplification
+  + Additional considerations
++ [Simulation](wiki/Simulation)
++ [Concept](wiki/Concept)
     
 
 #Quick Navigation
