@@ -8,6 +8,19 @@ As a part of swarm intelligent software project, the task has been defined to de
 * Miroslav Slavchev
 * Daniel Thyen
 
+	
+There are 2 way to create your TOC (summary) in your markdown document.
+
+1. Manually
+
+# My Table of content
+- [Section 1](#id-section1)
+- [Section 2](#id-section2)
+
+<div id='id-section1'/>
+## Section 1
+<div id='id-section2'/>
+## Section 2
 
 #Quick Navigation
 
