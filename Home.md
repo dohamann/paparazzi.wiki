@@ -14,4 +14,4 @@ As a part of swarm intelligent software project, the task has been defined to de
 |Model|Simulation|Concept|Problem|Future Work|related link|
 |:------:|:--------:|:-----:|:-----:|:-----:|:-----:|
 |[[Model]]|[[Simulation]]|[[Concept]]|[[ Problem]] | [[Future Work]]| [[Related Link]]|
-|Mathematical model of the scenario|Simulation of the model using v-rep |Description of the controllers|Issues that has been resolved |Future work |related link|
+|Mathematical model of the scenario|Simulation of the model using v-rep |Description of the controllers|Issues that have been resolved |Future work |related link|
