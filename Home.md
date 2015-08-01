@@ -16,8 +16,26 @@ As a part of swarm intelligent software project, the task has been defined to de
   + Task simplification
   + Additional considerations
 + [Simulation](wiki/Simulation)
+  + Set up v-rep
+  + Using the scene
+  + Interpreting the code
 + [Concept](wiki/Concept)
-    
+  + Height regulator
+  + PID controller for collision avoidance
+  + Float Controller
++ [Problems](wiki/Problem)
+  + Battery compensation
+  + Take Off
+  + Synchronization of the modules
+  + Float to Int
+  + Hanging
+  + Default value
++  [Future Work](wiki/Future Work)
+  + Stable, softer flight behaviour
+  + Several safety routines
++  [Related Link](wiki/Related Link)
+  + Work Distribution
+  + Videos
 
 #Quick Navigation
 
