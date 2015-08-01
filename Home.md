@@ -9,7 +9,7 @@ As a part of swarm intelligent software project, the task has been defined to de
 * Daniel Thyen
 
 
-#Quick navigation
+#Quick Navigation
 
 |Model|Simulation|Concept|Problem|Future Work|related link|
 |:------:|:--------:|:-----:|:-----:|:-----:|:-----:|
