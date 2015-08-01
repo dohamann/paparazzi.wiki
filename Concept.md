@@ -8,14 +8,13 @@ The PID controller algorithm involves three separate constant parameters, and is
 
 ## Implementation
 * P - present error:
-
-**
+** text
 * I - past error:
 
 ** with the help of a ringbuffer the past 5 values are getting saved (!! check number + implementation!!)
 * D - prediction of future errors:
 
-**
+** text
 Connecting all parts:
 
 # Float Controller
