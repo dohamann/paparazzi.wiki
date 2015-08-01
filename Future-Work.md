@@ -1,6 +1,6 @@
 # Any unresolved issues
 
-# Stable, softer flight behavior
+# Stable, softer flight behaviour
 - Write a new better battery compensation
 
 # Several safety routines
