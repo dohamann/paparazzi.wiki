@@ -9,13 +9,14 @@ The PID controller algorithm involves three separate constant parameters, and is
 ## Implementation
 * P - present error:
 
-   * text
+   * This is the current measurement from the sensor.
 * I - past error:
 
-   * with the help of a ringbuffer the past 5 values are getting saved (!! check number + implementation!!)
+   * with the help of a ringbuffer the past 6 values are getting saved and will be updated with each messurement.
 * D - prediction of future errors:
 
-   * text
+   * With the help of the past errors, form the I part, and an counter that counts the time the future error wll be predicted.
 Connecting all parts:
+In genearl all P,I and D parts getting added like a*P+b*I+c*D=result. Where are a,b and c are to there to give every error a wight. This constants are gettng by test to see how they work the best together.
 
 # Float Controller
