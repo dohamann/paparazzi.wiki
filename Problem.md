@@ -1,6 +1,9 @@
 # Battery compensation
 
+
 # Building foil
+The draft, produced by the rotors of the quadrocopter, blows the bulding foil backward, but not the safety net. However the messured distance is the of the bulding foil. So the quadrocopter flies into the net. Right now it is solved that is trying to maintain a distance of 50 cm from the wall instead of 30 cm. In the future maybe the building foil will be changed to bathroom curtains.
+(!!! Check values 30 cm and 50 cm !!!)
 
 #Take Off
 
@@ -9,6 +12,47 @@
 # Float to Int
 
 # Sonar
+## Analysis of the sonar
+For the following tests this sonar sensor was used
+* 4x Maxbotix I2CXL-MaxSonar-EZ0 (([Datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf)))
+
+   * I2C addresses: 0x71, 0x72, 0x73, 0x74
+
+### Static deviation
+
+In best case scenarios, the sensors would always measure about 3 cm less then expected. E.g. real distance 50 cm, measured distance 27 cm. This could vary for about 1 cm.
+
+### Measurement angle
+
+In all measured distances, the sonar was able to identify obstacles as far as 20 cm (?) to the left and right of the sensor.
+
+It seems, as if sonar waves only return after hitting an obstacle at 90°, which was possible with angles at about 40°.
+
+### Influence by rotor
+
+On the following linked pages the readings for the ultrasonic sensors can be found.
+The goal of these tests is to know, in how far the rotors have influence on the ultrasonic sensors.
+The modul "FINKEN_ACTUATORS_MODEL" shows the thrust and the modul "FINKEN_SENSOR_MODEL" shows the "distance_d_front", the measurement of the front ultrasonic sensor.
+
+
+Here the Quadrocopter was hand held in the air and kept in the specified distance and 
+the engine was slowly brought to maximum power. (E.g. air 30 cm)
+
+[Air 30 cm](Air-30-cm)
+
+<a href="https://github.com/dohamann/paparazzi/wiki/Air-80-cm">Air 80 cm</a>
+
+<a href="https://github.com/dohamann/paparazzi/wiki/Air-100-cm"> Air 100 cm</a>
+
+For the test on the table of the Quadrocopter was placed on a table and kept in the specified distance and 
+the engine was slowly brought to maximum power.
+
+<a href="https://github.com/dohamann/paparazzi/wiki/Table-30-cm"> Table 30 cm</a>
+
+<a href="https://github.com/dohamann/paparazzi/wiki/Table-50-cm">Table 50 cm</a>
+
+Result:
+The motor has hardly any influence on the sensor.
 
 #Frequency
 
