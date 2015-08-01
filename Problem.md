@@ -54,6 +54,8 @@ Result:
 The motor has hardly any influence on the sensor.
 
 #Frequency
+In order to make more measurements with the ultrasonic sensors the frequency was raised up to 4 Heart.
+This way walls can been earlyer and an evasion from the wall is better.(!!check value!!)
 
 #Hanging
 
