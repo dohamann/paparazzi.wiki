@@ -40,17 +40,16 @@ the engine was slowly brought to maximum power. (E.g. air 30 cm)
 
 [Air 30 cm](Air-30-cm)
 
-<a href="https://github.com/dohamann/paparazzi/wiki/Air-80-cm">Air 80 cm</a>
+[Air 80 cm](Air-80-cm)
 
-<a href="https://github.com/dohamann/paparazzi/wiki/Air-100-cm"> Air 100 cm</a>
+[Air 80 cm](Air-100-cm)
 
 For the test on the table of the Quadrocopter was placed on a table and kept in the specified distance and 
 the engine was slowly brought to maximum power.
 
-<a href="https://github.com/dohamann/paparazzi/wiki/Table-30-cm"> Table 30 cm</a>
+[Table 30](Table-30-cm)
 
-<a href="https://github.com/dohamann/paparazzi/wiki/Table-50-cm">Table 50 cm</a>
-
+[Table 50](Table-50-cm)
 Result:
 The motor has hardly any influence on the sensor.
 
