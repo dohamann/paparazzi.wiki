@@ -11,7 +11,7 @@ As a part of swarm intelligent software project, the task has been defined to de
 
 #Table of contents
 + [[Hardware]](#Hardware)
-+ [[Model]](#Model)
++ [Model](#Model)
   + [Variables and definitions](#Variables and definitions)
   + [Task simplification](#Task simplification)
     
