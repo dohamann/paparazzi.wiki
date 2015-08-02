@@ -54,7 +54,7 @@ Result:
 The motor has hardly any influence on the sensor.
 
 #Frequency
-In order to make more measurements with the ultrasonic sensors the frequency was raised up to 12 heart for all 4 sensors. So for 1 Sensor we messure with 3 heart.
+In order to make more measurements with the ultrasonic sensors the frequency was raised up to 12 hertz for all 4 sensors. So for 1 Sensor we messure with 3 hertz.
 
 #Hanging
 
