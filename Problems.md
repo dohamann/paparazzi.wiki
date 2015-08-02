@@ -1,8 +1,8 @@
 # Battery compensation
 
 
-# Building foil
-The draft, produced by the rotors of the quadrocopter, blows the bulding foil backward, but not the safety net. However the messured distance is the of the bulding foil. So the quadrocopter flies into the net. Right now it is solved that is trying to maintain a distance of 50 cm from the wall instead of 30 cm. In the future maybe the building foil will be changed to bathroom curtains.
+# Construction foil
+The draft, produced by the rotors of the quadrocopter, blows the construction foil backwards, but not the safety net. However the messured distance is the one of the bulding foil. So the quadrocopter flies into the net. Right now it is solved that is trying to maintain a distance of 50 cm from the wall instead of 30 cm. In the future maybe the building foil will be changed to bathroom curtains.
 (!!! Check values 30 cm and 50 cm !!!)
 
 #Take Off
