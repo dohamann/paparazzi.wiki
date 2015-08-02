@@ -15,7 +15,7 @@ The PID controller algorithm involves three separate constant parameters, and is
    * with the help of a ringbuffer the past 6 values are getting saved and will be updated with each messurement.
 * D - prediction of future errors:
 
-   * With the help of the past errors, form the I part, and an counter that counts the time the future error wll be predicted.
+   * With the help of the past errors, form the I part, and an counter that counts the time the future error will be predicted.
 
 Connecting all parts:
 In general all P,I and D parts getting added like a*P+b*I+c*D=result. Where are a,b and c are to there to give every error a weight. These constants are determined by testing to see how they work best together.
