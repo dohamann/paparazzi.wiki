@@ -1,4 +1,4 @@
-## Variables and definitions
+== Variables and definitions ==
 
 This model is based on three dimensions and all terms and definitions will be introduced according to them.  
 '''x'''-axis:  
@@ -20,7 +20,7 @@ In the same manner: '''tanB, sinB, cosB''' for roll.
 Rotations along the main angles are directly related to the x-, y- and z-components of acceleration. Thus, the axes themselves can be used for naming variables, e.g:  
 pitch affects the x-component of acceleration (a_x), hence tan(pitch) can be marked as '''tanX'''.  
 
-## Task simplification
+== Task simplification ==
 
 The quadcopter will maintain a constant height. Therefore motors should generate such force F, that its z-component should be equal to the gravitational force.  
 F_z = G  
@@ -37,7 +37,7 @@ This task can be solved via simple PID (or PD) controller: adjust throttle accor
 Since a_x = g * tanA, there is a simple linear dependency (assume g is constant). It is possible to control the finken's behavior on the x-axis with a PID (or PD) controller.  
 The same holds for y-axis.
 
-## Additional considerations
+== Additional considerations ==
 
 1. PID and PD controllers:  
 In certain cases it is desirable to limit the possible output range of a PID controller. E.g, limit the throttle correction from -30 to 30, as higher values may be harmful to the motors.  
