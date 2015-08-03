@@ -15,8 +15,10 @@ As a part of swarm intelligent software project, the task has been defined to de
   + Using the scene
   + Interpreting the code
 + [Concept](wiki/Concept)
-  + Height regulator
+  + PID controller
   + PID controller for collision avoidance
+  + Height regulator
+  + Modules
 + [Problems](wiki/Problems)
   + Environment
   + Take Off
