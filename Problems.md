@@ -52,9 +52,9 @@ the engine was slowly brought to maximum power.
 Result:
 The motor has hardly any influence on the sensor.
 
-#Frequency
+##Frequency
 In order to make more measurements with the ultrasonic sensors the frequency was raised up to 12 hertz for all 4 sensors. So for 1 Sensor we messure with 3 hertz.
 
-#Hanging
+##Hanging
 
-#Default value
+##Default value
