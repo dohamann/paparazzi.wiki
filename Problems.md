@@ -48,6 +48,7 @@ the engine was slowly brought to maximum power.
 [Table 30](Table-30-cm)
 
 [Table 50](Table-50-cm)
+
 Result:
 The motor has hardly any influence on the sensor.
 
