@@ -1,4 +1,5 @@
 :<math>a = b \; \Leftrightarrow \; a + c = b + c</math>
+$$ a/(a+b) $$
 
 # Any unresolved issues
 In every project it is possible that there are points which are not completely processed or not at all, because the time is missing or these problems are not important enough. However, the completion or the creation of solutions would improve the project and can result in a stable flight behaviour. Therefore, we want to show the points which could be improved or supplemented.
