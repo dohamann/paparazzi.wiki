@@ -2,15 +2,15 @@
 
 This model is based on three dimensions and all terms and definitions will be introduced according to them. <br>  
 
-'''x'''-axis <br>
+* '''x'''-axis <br>
 Main angle: '''roll'''  <br>
 Corresponding angle: '''pitch (alpha)'''  <br>
 Corresponding directions: '''front, back''' (positive pitch yields acceleration towards front)  <br>
-'''y'''-axis:  <br>
+* '''y'''-axis:  <br>
 Main angle: '''pitch'''  <br>
 Corresponding angle: '''roll (beta)'''  <br>
 Corresponding directions: '''right, left''' (positive roll yields acceleration towards right)  <br>
-'''z'''-axis:  <br>
+* '''z'''-axis:  <br>
 Main angle: '''yaw (gamma)'''  <br>
 Corresponding directions: '''up, down'''  <br>
 
