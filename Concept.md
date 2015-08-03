@@ -4,7 +4,7 @@ A proportional-integral-derivative controller (PID controller) is a control loop
 
 The PID controller algorithm involves three separate constant parameters, and is accordingly sometimes called three-term control: the proportional, the integral and derivative values, denoted P, I, and D. Simply put, these values can be interpreted in terms of time: P depends on the present error, I on the accumulation of past errors, and D is a prediction of future errors, based on current rate of change. The weighted sum of these three actions is used to adjust the process via a control element such as the position of a control valve, a damper, or the power supplied to a heating element. <sup>[1](https://en.wikipedia.org/wiki/PID_controller)</sup>
 
-# Implementation - generally
+## Implementation - generally
 * P - present error:
 
    * This is the current measurement from the sensor.
@@ -25,6 +25,7 @@ If an object in 100 cm distance is detected the quadrocopter starts to move away
 # Float Controller
 With the help of a PID controller the acceleration for the X- and Y-axis is calculated. Where are the sonar at the front and back are used to calculate the X-axis acceleration and the left and right sonar are used for the y-axis acceleration calculation.
 In order to get the acceleration for example for the X-axis first the velocity is calculated. The highest newest measured distance among the front or back sensor is taken. From this value the old measurement value is subtracted, so the old front measurement or old back measurement, whichever is the higher will be taken here. Next the acceleration is calculated with the help of an PID controller.
+
 # Height regulator
 In order to measure the hight an infra red sensor is used. This axis vertical to the ground is the Z-axis.
 Our goal is to maintain a hight of XX cm.
