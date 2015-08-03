@@ -18,12 +18,9 @@ As a part of swarm intelligent software project, the task has been defined to de
   + Height regulator
   + PID controller for collision avoidance
 + [Problems](wiki/Problems)
-  + Battery compensation
+  + Environment
   + Take Off
-  + Synchronization of the modules
-  + Float to Int
-  + Hanging
-  + Default value
+  + Sonar
 +  [Future Work](wiki/Future Work)
   + Stable, softer flight behaviour
   + Several safety routines
