@@ -47,7 +47,7 @@ f(x) =  x, if min <= x < max
 ......  max, if max <= x  
 then it has no derivative in the points x = min and x = max. Instead of clipping, the output is to be approximated via a sigmoid function.  
 
-2. Decimal point arithmetic  
+2. Decimal point arithmetic:  
 Under the current circumstances floating-point arithmetic operations on the embedded hardware may be significantly time consuming. This poses a risk to hinder the overall performance of the system. In order to avoid this, all values can be converted to integers.
 
 
