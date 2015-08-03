@@ -55,6 +55,8 @@ The motor has hardly any influence on the sensor.
 ##Frequency
 In order to make more measurements with the ultrasonic sensors the frequency was raised up to 12 hertz for all 4 sensors. So for 1 sensor we measure with 3 hertz.
 
+Also to mention is that it was tried to use the 2 opposing sensors in order to raise the measurement frequency. But this approach is not used because the 2 opposing ultra sonic sensors influence each other. This results in wrong measurement and so it is not used.
+
 ##Hanging
 From time to time the sonar stopped with the measurement and gave back a fixed value of a measure. This was fixed by Christoph through fixing the driver.
 Also the telemetry stopped working from time to time, but this was also fixed by Christoph. 
