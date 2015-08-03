@@ -22,10 +22,6 @@ In general all P,I and D parts getting added like a*P+b*I+c*D=result. Where are 
 For every direction (front, right, back. left)  is an ultrasonic sensor given. For each of them is a PD controller used.
 If an object in 100 cm distance is detected the quadrocopter starts to move away from the object. This happens with the help of change of the setpoints from the angles alpha and beta. These two angles describe how the quadrocopter is in the air regarding  the X- and Y-axis. This axis are seen horizontal to the ground.
 
-# Float Controller
-With the help of a PID controller the acceleration for the X- and Y-axis is calculated. Where are the sonar at the front and back are used to calculate the X-axis acceleration and the left and right sonar are used for the y-axis acceleration calculation.
-In order to get the acceleration for example for the X-axis first the velocity is calculated. The highest newest measured distance among the front or back sensor is taken. From this value the old measurement value is subtracted, so the old front measurement or old back measurement, whichever is the higher will be taken here. Next the acceleration is calculated with the help of an PID controller.
-
 # Height regulator
 In order to measure the hight an infra red sensor is used. This axis vertical to the ground is the Z-axis.
 Our goal is to maintain a hight of XX cm.
