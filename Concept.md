@@ -19,18 +19,18 @@ Connecting all parts:
 In general all P,I and D parts getting added like $a*P + b*I + c*D=result$. Where are a,b and c are to there to give every error a weight. These constants are determined by testing to see how they work the best together.
 
 # PID controller for collision avoidance
-For every direction (front, right, back. left)  is an ultrasonic sensor given. For each of them is a PD controller used.
+For every direction (front, right, back, left)  is an ultrasonic sensor given. For each of them is a PD controller used.
 If an object in 100 cm distance is detected the quadrocopter starts to move away from the object. This happens with the help of change of the setpoints from the angles alpha and beta. These two angles describe how the quadrocopter is in the air regarding  the X- and Y-axis. This axis are seen horizontal to the ground.
 
 # Height regulator
-In order to measure the hight an infra red sensor is used. This axis vertical to the ground is the Z-axis.
+In order to measure the height an infrared sensor is used. This axis vertical to the ground is the Z-axis.
 Our goal is to maintain a hight of 50 cm, which is set in the flight plan.
 In order to do so the error between the setpoint and the measured vale is calculated.
-If there is no error everything is fine. But if there is an error the thrust will be calculated new. This happens with the help of the last two thrust values and the last 2 error values. This formula  idea is [??? Christoph fragen???]
+If there is no error everything is fine. But if there is an error the thrust will be calculated new. This happens with the help of the last two thrust values and the last 2 error values. This formula idea is [??? Christoph fragen???]
 
 #Modules
 There are the modules:
-- finken_model_sensors, which sets the values for the sensors and doing also some filtering. It has a frequency of 3.75 Hz, because the drum of the sensors works with 15 Hz and there are 4 Sensor.
+- finken_model_sensors, which sets the values for the sensors and doing also some filtering. It has a frequency of 3.75 Hz, because the i2c bus works with 15 Hz and there are 4 Sensor connected to it.
 - wall_avoidance_controller, which contains the wall avoidance and it has a frequency of 3.75 Hz, because this module uses the values from finke_model_sonsors.
-- finken_model_system, which contains the hight control and also telemetry. It has a frequency of 30 Hz.
+- finken_model_system, which contains the height control and also telemetry. It has a frequency of 30 Hz.
 - float_controller, which contains the acceleration calculation. It is implemented, but not used (see future work).
