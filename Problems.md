@@ -18,7 +18,7 @@ For the following tests this sonar sensor was used
 
 ### Static deviation
 
-In best case scenarios, the sensors would always measure about 3 m less then expected. E.g. real distance 50 cm, measured distance 47 cm. This could vary for about 1 cm.
+In best case scenarios, the sensors would always measure about 3 cm less then expected. E.g. real distance 50 cm, measured distance 47 cm. This could vary for about 1 cm.
 
 ### Measurement angle
 
