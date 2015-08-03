@@ -6,10 +6,6 @@ The Problem is that the infra red sensor, which should measure the hight will no
 This Probem s solved by ignoring the infra red sensor and use an fixed throttle for a smal time and then change to the measurements and use of the controller.
 
 
-#Synchronization of the modules
-
-
-
 # Sonar
 ## Analysis of the sonar
 For the following tests this sonar sensor was used
