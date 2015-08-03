@@ -7,8 +7,11 @@ The goal of this function is that when the battery is low charged to calculate a
 
 ## Float Controller
 The goal of the float controller should be to measure the acceleration for the X- and Y-axis of the quadrocopter. It already exists an implementation for this, but it does not work, because the hardware is not good enough.
+
 The approach was to use a PID controller in order to calculate the acceleration for the X- and Y-axis. Where are the sonar at the front and back are used to calculate the X-axis acceleration and the left and right sonar are used for the Y-axis acceleration calculation.
+
 In order to get the acceleration for example for the X-axis first the velocity is calculated. The highest newest measured distance among the front or back sensor is taken. From this value the old measurement value is subtracted, so the old front measurement or old back measurement, whichever is the higher will be taken here. 
+
 If the acceleration is given it could be calculated where the quadrocopter would be some seconds in the future. So a better wall avoidance could maybe reached.
 
 Update:
@@ -21,4 +24,6 @@ The problem is that decimal point arithmetic operations can be time consuming on
 - If the quadrocopter fly into the security net the quadrocopter sill wants to rotate the rotors in order to fly. So right now the quadrocopter must be stopped with the kill switch of the remote control. So an safety routine to stop the rotors when one or rotors can not rotate would be good.
 
 - It is not possible to control the quadrocopter when the battery voltage to low. Also when the voltage of the battery is to low it can damage the battery. So it would good if the quadrocopter can land safely on its own when the voltage of the battery is low.
+
+- From time to time it happens that when the quadrocopter is started in idle mode not all rotors are rotating. If not all rotors rotate the balance at the Take Off is not given. This can be solved by increase the thrust a little for a short time. So before the Take Off is started an safety routine could solve the problem.
 - !!! check out what happens if the connection the the remote control is lost !!!
