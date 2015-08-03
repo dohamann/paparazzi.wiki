@@ -26,13 +26,11 @@ If an object in 100 cm distance is detected the quadrocopter starts to move away
 In order to measure the hight an infra red sensor is used. This axis vertical to the ground is the Z-axis.
 Our goal is to maintain a hight of 50 cm, which is set in the flight plan.
 In order to do so the error between the setpoint and the measured vale is calculated.
-If there is no error everything is fine. But if there is an error the thrust will be calculated new. This happens with the help of the last two thrust values and the last 2 error values. This formula  idea is [??? Christoph Fragen???]
+If there is no error everything is fine. But if there is an error the thrust will be calculated new. This happens with the help of the last two thrust values and the last 2 error values. This formula  idea is [??? Christoph fragen???]
 
-#Synchronization of the modules
+#Modules
 There are the modules:
-- finken_model_system, which contains the hight control
-- wall_avoidance_controller, which contains the wall avoidance
-- float_controller, which contains the acceleration calculation, but is not used only implemented (see future work)
-- finken_model_sensors, which sets the values for the sensors and doing also some filtering
-
-These modules are synchronized by  
+- finken_model_sensors, which sets the values for the sensors and doing also some filtering. It has a frequency of 3.75 Hz, because the drum of the sensors works with 15 Hz and there are 4 Sensor.
+- wall_avoidance_controller, which contains the wall avoidance and it has a frequency of 3.75 Hz, because this module uses the values from finke_model_sonsors.
+- finken_model_system, which contains the hight control and also telemetry. It has a frequency of 30 Hz.
+- float_controller, which contains the acceleration calculation. It is implemented, but not used (see future work).
