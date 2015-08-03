@@ -1,7 +1,7 @@
 ## Set up v-rep
-[Download](http://www.coppeliarobotics.com/downloads.html) the v-rep archive and unzip it.  
-[Download](https://github.com/dohamann/paparazzi/blob/master/sim/utilitiesFun.lua) **utilitiesFun.lua** in the newly created directory. This will make the script file globally accessible from all scenes.  
-[Download](https://github.com/dohamann/paparazzi/blob/master/sim/SingleWall.ttt) **singleWall.ttt** - this is the scene setting used for simulation purposes.
++ [Download](http://www.coppeliarobotics.com/downloads.html) the v-rep archive and unzip it.  
++ [Download](https://github.com/dohamann/paparazzi/blob/master/sim/utilitiesFun.lua) **utilitiesFun.lua** in the newly created directory. This will make the script file globally accessible from all scenes.  
++ [Download](https://github.com/dohamann/paparazzi/blob/master/sim/SingleWall.ttt) **singleWall.ttt** - this is the scene setting used for simulation purposes.
 
 Open v-rep either by running the .exe (Windows) or by calling ./vrep.sh (in case you are using Linux).  
 Go to File > Open scene... and load singleWall.ttt
@@ -12,8 +12,8 @@ Go to File > Open scene... and load singleWall.ttt
 
 From "Scene hierarchy" open the script associated with the dummy object (a small document icon on its right side).  
 There we can find two types of code:  
-1) code related strictly to the practical assignment (that should later be implemented in the existing system).  
-2) code used only for simulation purposes: it is surrounded by > SIMULATION ONLY warnings and bears importance only to the purposes of achieving a better simulation (e.g control over sensor update rates or alternative flight modes in order to test only certain components of the system).  
+1. code related strictly to the practical assignment (that should later be implemented in the existing system).  
+2. code used only for simulation purposes: it is surrounded by > SIMULATION ONLY warnings and bears importance only to the purposes of achieving a better simulation (e.g. control over sensor update rates or alternative flight modes in order to test only certain components of the system).  
 This type of code must not be implemented.  
 There are additional comments included in the code in order to make the porting task easier.
 
@@ -50,7 +50,7 @@ proxyHandles and irHandle - store handles for the respective sensors.
 
 ### Utilities
 
-newPIDController(p, i, d, errorScaleCoeff, pidScaleCoeff) - constructor for PID controller. In order to avoid float arithmetic (which can be dangerously slow), two scaling coefficients are added: pidScaleCoeff is with regard to the p, i and d coefficients (e.g 0.6, 0.8, 0.4, which should be multiplied by 10 to convert to integers). In order to avoid rounding errors, errorScaleCoeff is used.  
+newPIDController (p, i, d, errorScaleCoeff, pidScaleCoeff) - constructor for PID controller. In order to avoid float arithmetic (which can be dangerously slow), two scaling coefficients are added: pidScaleCoeff is with regard to the p, i and d coefficients (e.g. 0.6, 0.8, 0.4, which should be multiplied by 10 to convert to integers). In order to avoid rounding errors, errorScaleCoeff is used.  
 pS, iS, dS - scaled p, i and d coefficients.  
 setMinMax() - set mix and max to scaled boundaries. Also sets the integral to 0.  
 adjust() - evaluate a correction output based on a scaled up error and coefficients. The result is scaled down to avoid inconsistency.  
