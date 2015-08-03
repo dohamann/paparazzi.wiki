@@ -16,11 +16,11 @@ The PID controller algorithm involves three separate constant parameters, and is
    * With the help of the past errors, form the I part, and an counter that counts the time the future error will be predicted.
 
 Connecting all parts:
-In general all P,I and D parts getting added like <math> a*P + b*I + c*D=result </math>. Where are a,b and c are to there to give every error a weight. These constants are determined by testing to see how they work the best together.
+Generally to get the result of controller the P, I and D parts added together in equation like a * P + b * I + c * D = result. Where a, b and c constants are used for weighting every error. These constants are determined by testing to see how they work the best together.
 
 # PID controller for collision avoidance
-For every direction (front, right, back, left)  is an ultrasonic sensor given. For each of them is a PD controller used.
-If an object in 100 cm distance is detected the quadrocopter starts to move away from the object. This happens with the help of change of the setpoints from the angles alpha and beta. These two angles describe how the quadrocopter is in the air regarding  the X- and Y-axis. This axis are seen horizontal to the ground.
+For each direction (front, right, back, left), there is an ultrasonic sensor on copter. For each sensor the PID controller will be calculated separately.
+If an object in 100 cm distance is detected the quadrocopter starts to move away from the object. This happens with the help of change of the setpoints from the angles alpha and beta. These two angles describe how the quadrocopter is in the air regarding the X- and Y-axis. This axis are seen horizontal to the ground.
 
 # Height regulator
 In order to measure the height an infrared sensor is used. This axis vertical to the ground is the Z-axis.
