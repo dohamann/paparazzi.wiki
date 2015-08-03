@@ -16,11 +16,10 @@ The PID controller algorithm involves three separate constant parameters, and is
    * With the help of the past errors, form the I part, and an counter that counts the time the future error will be predicted.
 
 Connecting all parts:
-Generally to get the result of controller the P, I and D parts added together in equation like a * P + b * I + c * D = result. Where a, b and c constants are used for weighting every error. These constants are determined by testing to see how they work the best together.
+Generally to get the result of controller the P, I and D parts added together in an equation like a * P + b * I + c * D = result. Where a, b and c are used for weighting every error. These constants are determined by testing to see how they work the best together.
 
 # PID controller for collision avoidance
-For each direction (front, right, back, left), there is an ultrasonic sensor on copter. For each sensor the PID controller will be calculated separately.
-If an object in 100 cm distance is detected the quadrocopter starts to move away from the object. This happens with the help of change of the setpoints from the angles alpha and beta. These two angles describe how the quadrocopter is in the air regarding the X- and Y-axis. This axis are seen horizontal to the ground.
+For each direction (front, right, back, left), there is an ultrasonic sensor on copter. For each sensor the PID controller will be calculated separately. Regarding to multiple tests a safe distance to achieve avoiding the collision of quadrocopter with an object has been defined, which is 100 cm. If an Objects is detected in distance closer than 100 cm, the quadrocopter starts to move away from it. This happens with the help of changing the set points of the angles alpha and beta, where these two angles describe how the quadrocopter positions in the air regarding to the X- and Y-axis. Notice that X-axis is horizontal and Y-axis is vertical.
 
 # Height regulator
 In order to measure the height an infrared sensor is used. This axis vertical to the ground is the Z-axis.
@@ -29,8 +28,10 @@ In order to do so the error between the setpoint and the measured vale is calcul
 If there is no error everything is fine. But if there is an error the thrust will be calculated new. This happens with the help of the last two thrust values and the last 2 error values. This formula idea is [??? Christoph fragen???]
 
 #Modules
-There are the modules:
-- finken_model_sensors, which sets the values for the sensors and doing also some filtering. It has a frequency of 3.75 Hz, because the i2c bus works with 15 Hz and there are 4 Sensor connected to it.
-- wall_avoidance_controller, which contains the wall avoidance and it has a frequency of 3.75 Hz, because this module uses the values from finke_model_sonsors.
+In order to mange different components of the project, following modules and corresponding frequencies have been defined:  
+* finken_model_sensors: 
+  Filter and set the values for each sensors regarding to the row data of the measurement. The frequency of this module has been set to 3.75 Hz, since the i2c bus for receiving four sensors row data works with 15 Hz.
+- wall_avoidance_controller:
+ Contains the wall avoidance and has a frequency of 3.75 Hz, since this module uses the values from finke_model_sonsors.
 - finken_model_system, which contains the height control and also telemetry. It has a frequency of 30 Hz.
 - float_controller, which contains the acceleration calculation. It is implemented, but not used (see future work).
