@@ -1,11 +1,10 @@
-# Battery compensation
-
-
 # Construction foil
-The draft, produced by the rotors of the quadrocopter, blows the construction foil backwards, but not the safety net. However the messured distance is the one of the bulding foil. So the quadrocopter flies into the net. Right now it is solved that is trying to maintain a distance of 50 cm from the wall instead of 30 cm. In the future maybe the building foil will be changed to bathroom curtains.
-(!!! Check values 30 cm and 50 cm !!!)
+The draft, produced by the rotors of the quadrocopter, blows the construction foil backwards, but not the safety net. However the messured distance is the one of the bulding foil. So the quadrocopter flies into the net. Right now it is solved that is trying to maintain a distance of 100 cm from the wall instead of 70 cm. In the future maybe the building foil will be changed to bathroom curtains.
 
 #Take Off
+The Problem is that the infra red sensor, which should measure the hight will not work when the quadrocopter is on the ground. Because it wll only f the distance is bigger than 15 cm.
+This Probem s solved by ignoring the infra red sensor and use an fixed throttle for a smal time and then change to the measurements and use of the controller.
+
 
 #Synchronization of the modules
 
