@@ -9,6 +9,7 @@ The goal of this fuction is that when the battery is low charged to calculate an
 With the help of a PID controller the acceleration for the X- and Y-axis is calculated. Where are the sonar at the front and back are used to calculate the X-axis acceleration and the left and right sonar are used for the y-axis acceleration calculation.
 In order to get the acceleration for example for the X-axis first the velocity is calculated. The highest newest measured distance among the front or back sensor is taken. From this value the old measurement value is subtracted, so the old front measurement or old back measurement, whichever is the higher will be taken here. Next the acceleration is calculated with the help of an PID controller.
 
+## Float to Int
 
 # Several safety routines
 - Stopping the rotors if or more can not rotate, because if the quadrocopter fly into the security net it still wants to rotate and must be stopped with the kill switch of the remote controll.
