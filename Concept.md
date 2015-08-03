@@ -27,3 +27,5 @@ In order to measure the hight an infra red sensor is used. This axis vertical to
 Our goal is to maintain a hight of XX cm.
 In order to do so the error between the setpoint and the measured vale is calculated.
 If there is no error everything is fine. But if there is an error the thrust will be calculated new. This happens with the help of the last two thrust values and the last 2 error values. This formula  idea is [???]
+
+#Synchronization of the modules
