@@ -1,9 +1,9 @@
-# Construction foil
-The draft, produced by the rotors of the quadrocopter, blows the construction foil backwards, but not the safety net. However the measured distance is the one of the building foil. So the quadrocopter flies into the net. Right now it is solved that is trying to maintain a distance of 100 cm from the wall. This way a 
+# Environment
+The draft, produced by the rotors of the quadrocopter, blows the construction foil of our arena backwards, but not the safety net. However the measured distance is the one of the construction foil. So the quadrocopter flies into the net. Right now it is solved that is trying to maintain a distance of 100 cm from the wall. This way a 
 collision with the net can be delayed, but not completely prevented. In the future maybe the building foil will be changed to bathroom curtains.
 
 Update:
-The building foil was changed to bathroom curtains. However the distance of 100 cm to the wall will still be kept in order to avoid the wall.
+The construction foil was changed to bathroom curtains. However the distance of 100 cm to the wall will still be kept in order to avoid the wall.
 
 #Take Off
 The problem is that the infrared sensor, which should measure the height will not work when the quadrocopter is on the ground. Correct measurements are only to be expected over a height of 15 cm.
@@ -65,3 +65,7 @@ Also the telemetry stopped working from time to time, but this was also fixed by
 
 ##Default value
 The ultrasonic sensor can measure up to 765 cm. If no object is detected, the maximum value (765) will be returned. This is a problem, because it can end up in spikes in the measurement. Without any filter, this could result in unstable flight behaviour. Therefore the value 765 will be ignored and the value from the previous measurement will be taken.
+
+#Synchronization of the modules
+
+???
