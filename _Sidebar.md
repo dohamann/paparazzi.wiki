@@ -4,8 +4,6 @@
 
 **[[Simulation]]**
 
-**[[Analysis of the sonar]]**
-
 **[[Concept]]**
 
 **[[Problems]]**
