@@ -1,8 +1,8 @@
 == Variables and definitions ==
 
-This model is based on three dimensions and all terms and definitions will be introduced according to them.  
+This model is based on three dimensions and all terms and definitions will be introduced according to them. <br>  
  
-:<math> x-axis \:\: : Main angle: \mathbf{roll} </math> <br>
+:<math> x-axis \:\: : Main angle:\:\: \mathbf{roll} </math> <br>
 Main angle: '''roll'''  <br>
 Corresponding angle: '''pitch (alpha)'''  <br>
 Corresponding directions: '''front, back''' (positive pitch yields acceleration towards front)  <br>
