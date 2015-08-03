@@ -6,6 +6,8 @@ As a part of swarm intelligent software project, the task has been defined to de
 
 #Table of contents
 + [Hardware](wiki/Hardware)
+  + Sensors
+  + Motors
 + [Mathematical Model](wiki/Model)
   + Variables and definitions
   + Task simplification
