@@ -32,7 +32,7 @@ Let tanA = tan(pitch) and tanB = tan(roll), then : <br> <br>
 :<math> y-axis:\: \:\:\: a_y =\:\: a_z * tanB = g * tanB </math>
 Therefore, as long as the coptert maintains constant height, acceleration in x and y can be directly manipulated by pitch and roll. This allows the flight control to be divided in two significantly simpler tasks:  <br>
 
-; Vertical control 
+# Vertical control 
 : This task can be solved via simple PID (or PD) controller: adjust throttle according to the difference between current and desired height.
 <br>
 ; Vertical control : This task can be solved via simple PID (or PD) controller: adjust throttle according to the difference between current and desired height.  <br>
