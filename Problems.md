@@ -9,7 +9,6 @@ The building foil was changed to bathroom curtains. However the distance of 100 
 The Problem is that the infra red sensor, which should measure the hight will not work when the quadrocopter is on the ground. Because it will only if the distance is bigger than 15 cm.
 This problem is solved by ignoring the infra red sensor and use an fixed throttle for a small time and then starting the measurement and use the controller.
 
-
 # Sonar
 ## Analysis of the sonar
 For the following tests this sonar sensor was used
