@@ -1,18 +1,24 @@
 # Any unresolved issues
-In every project it is possible that there are points which are not completely processed or not at all, because the time is missing or these problems are not important enough. However, the completion or the creation of solutions would improve the project and can result in a stable flight behaviour. Therefore, we want to show the points which could be improved or supplemented.
+In every project it is possible that there are points which are not completely processed or not at all, because the time is missing or these problems are not important enough. However, the completion or the creation of solutions would improve the project and can result in a stable flight behavior. Therefore, we want to show the points which could be improved or supplemented.
 
 ## Battery compensation
-The battery compensation can be found in finken_model_actuators. The input is an setpoint for a thrust and the goal is to maintain this thrust, even when the battery has a low voltage. Because the problem is, that for example a thrust of 0.5 could result in a thrust of 0.4 when the battery has a low voltage.
-The goal of this fuction is that when the battery is low charged to calculate an thrust that does the wanted result.
+The battery compensation can be found in finken_model_actuators. The input is an setpoint for a thrust and the goal is to maintain this thrust, even when the battery has a low voltage. Because the problem is, that for example a thrust of 0.5 could result in a actual thrust of 0.4 when the battery has a low voltage.
+The goal of this function is that when the battery is low charged to calculate an thrust that does the wanted result.
 
 ## Float Controller
-With the help of a PID controller the acceleration for the X- and Y-axis is calculated. Where are the sonar at the front and back are used to calculate the X-axis acceleration and the left and right sonar are used for the y-axis acceleration calculation.
-In order to get the acceleration for example for the X-axis first the velocity is calculated. The highest newest measured distance among the front or back sensor is taken. From this value the old measurement value is subtracted, so the old front measurement or old back measurement, whichever is the higher will be taken here. Next the acceleration is calculated with the help of an PID controller.
+The goal of the float controller should be to measure the acceleration for the X- and Y-axis of the quadrocopter. It already exists an implementation for this, but it does not work, because the hardware is not good enough.
+The approach was to use a PID controller in order to calculate the acceleration for the X- and Y-axis. Where are the sonar at the front and back are used to calculate the X-axis acceleration and the left and right sonar are used for the Y-axis acceleration calculation.
+In order to get the acceleration for example for the X-axis first the velocity is calculated. The highest newest measured distance among the front or back sensor is taken. From this value the old measurement value is subtracted, so the old front measurement or old back measurement, whichever is the higher will be taken here. 
+If the acceleration is given it could be calculated where the quadrocopter would be some seconds in the future. So a better wall avoidance could maybe reached.
+
+Update:
+A flow sensor was added and this could maybe help to calculate the acceleration. This new hardware is not considered because this was added at the end of the project to the quadrocopter.
 
 ## Float to Int
+The problem is that decimal point arithmetic operations can be time consuming on the embedded hardware. Right now only the simulation uses float to integer conversion. In the future the float to integer conversion could also implemented for the hardware in order to be more time efficient.
 
 # Several safety routines
-- Stopping all rotors if one or more can not rotate, because if the quadrocopter fly into the security net it still wants to rotate and must be stopped with the kill switch of the remote controll.
+- If the quadrocopter fly into the security net the quadrocopter sill wants to rotate the rotors in order to fly. So right now the quadrocopter must be stopped with the kill switch of the remote control. So an safety routine to stop the rotors when one or rotors can not rotate would be good.
 
-- It is not possble to controll the quadrocopter when the battery voltage to low. Also when the voltage of the battery is to low it can damage the battery. So it would good if the quadrocopter can land safely on its own when the volage of the battery is low.
-- !!! check out what happens if the connection the the remote controll is lost !!!
+- It is not possible to control the quadrocopter when the battery voltage to low. Also when the voltage of the battery is to low it can damage the battery. So it would good if the quadrocopter can land safely on its own when the voltage of the battery is low.
+- !!! check out what happens if the connection the the remote control is lost !!!
