@@ -14,10 +14,10 @@ Corresponding directions: '''right, left''' (positive roll yields acceleration t
 Main angle: '''yaw (gamma)'''  <br>
 Corresponding directions: '''up, down'''  <br>
 
-Pitch, roll and yaw are known as alpha, beta and gamma, respectively. Therefore, a simple naming scheme can be imposed on variables corresponding to triangular functions, e.g.: 
+Pitch, roll and yaw are known as alpha, beta and gamma, respectively. Therefore, a simple naming scheme can be imposed on variables corresponding to triangular functions, e.g. : 
 tan(pitch) = tan(alpha), or '''tanA''' for short (similarly: '''sinA, cosA''').  
 In the same manner: '''tanB, sinB, cosB''' for roll.  
-Rotations along the main angles are directly related to the x-, y- and z-components of acceleration. Thus, the axes themselves can be used for naming variables, e.g:  
+Rotations along the main angles are directly related to the x-, y- and z-components of acceleration. Thus, the axes themselves can be used for naming variables, e.g. :  
 pitch affects the x-component of acceleration (a_x), hence tan(pitch) can be marked as '''tanX'''.  
 
 == Task simplification ==
