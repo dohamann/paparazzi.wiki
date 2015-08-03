@@ -2,8 +2,8 @@
 
 This model is based on three dimensions and all terms and definitions will be introduced according to them. <br>  
 
-# '''x'''-axis 
-## Main angle: '''roll'''  <br>
+* '''x'''-axis 
+** Main angle: '''roll'''  <br>
 Corresponding angle: '''pitch (alpha)'''  <br>
 Corresponding directions: '''front, back''' (positive pitch yields acceleration towards front)  <br>
 * '''y'''-axis:  <br>
