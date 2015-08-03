@@ -34,7 +34,7 @@ Therefore, as long as the coptert maintains constant height, acceleration in x a
 # Vertical control 
 : This task can be solved via simple PID (or PD) controller: adjust throttle according to the difference between current and desired height.
 # Planar (x,y) control 
-: Since <math>:\:\: \:\ a_x = g * tanA </math>, there is a simple linear dependency (assume g is constant). It is possible to control the finken's behavior on the x-axis with a PID (or PD) controller.  
+: Since: <math>\:\: \:\ a_x = g * tanA </math>, there is a simple linear dependency (assume g is constant). It is possible to control the finken's behavior on the x-axis with a PID (or PD) controller.  
 The same holds for y-axis. <br>
 
 == Additional considerations ==
