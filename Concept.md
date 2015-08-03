@@ -16,7 +16,7 @@ The PID controller algorithm involves three separate constant parameters, and is
    * With the help of the past errors, form the I part, and an counter that counts the time the future error will be predicted.
 
 Connecting all parts:
-In general all P,I and D parts getting added like a*P+b*I+c*D=result. Where are a,b and c are to there to give every error a weight. These constants are determined by testing to see how they work the best together.
+In general all P,I and D parts getting added like $a*P + b*I + c*D=result$. Where are a,b and c are to there to give every error a weight. These constants are determined by testing to see how they work the best together.
 
 # PID controller for collision avoidance
 For every direction (front, right, back. left)  is an ultrasonic sensor given. For each of them is a PD controller used.
