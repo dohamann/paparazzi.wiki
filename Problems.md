@@ -8,7 +8,7 @@ This Probem s solved by ignoring the infra red sensor and use an fixed throttle 
 
 #Synchronization of the modules
 
-# Float to Int
+
 
 # Sonar
 ## Analysis of the sonar
