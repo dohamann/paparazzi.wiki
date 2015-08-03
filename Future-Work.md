@@ -1,8 +1,7 @@
 # Any unresolved issues
-In every project it is possible that there are points which are not completely processed or not at all, because the time is missing or these problems are not important enough. However, the completion or the creation of solutions would improve the project and can result in a stable flight behavior. Therefore, we want to show the points which could be improved or supplemented.
-
+In every project, it can be possible that some issues could not be completely resolved or even be proceed at all, which may be caused throw the time limit or less priority of this issues due to subject of the project. However, completely resolving or proceeding these issues would improve the project and in the case of this project could cause more stable flight behaviour. Accordingly, in the following a list of issues, which could be improved or  supplemented, are mentioned.
 ## Battery compensation
-The lower the voltage of the finkens battery gets, the weaker the rotors become. To maintain a constant thrust, it is therefore usefull to compensate the voltage loss with higher rotor input.
+The lower the voltage of the finkens battery gets, the weaker the rotors twists. To maintain a constant thrust, is therefore usefull to compensate the voltage loss with higher rotor input.
 
 Currently, such a battery compensation can be found in finken_model_actuators. The input is an setpoint for a thrust and the goal is to maintain this thrust, even when the battery has a low voltage.
 
