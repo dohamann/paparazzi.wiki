@@ -28,10 +28,12 @@ In order to do so the error between the setpoint and the measured vale is calcul
 If there is no error everything is fine. But if there is an error the thrust will be calculated new. This happens with the help of the last two thrust values and the last 2 error values. This formula idea is [??? Christoph fragen???]
 
 #Modules
-In order to mange different components of the project, following modules and corresponding frequencies have been defined:  
+In order to mange different components of the project, following modules and their corresponding frequencies have been defined:  
 * finken_model_sensors: 
   Filter and set the values for each sensors regarding to the row data of the measurement. The frequency of this module has been set to 3.75 Hz, since the i2c bus for receiving four sensors row data works with 15 Hz.
-- wall_avoidance_controller:
- Contains the wall avoidance and has a frequency of 3.75 Hz, since this module uses the values from finke_model_sonsors.
-- finken_model_system, which contains the height control and also telemetry. It has a frequency of 30 Hz.
-- float_controller, which contains the acceleration calculation. It is implemented, but not used (see future work).
+* wall_avoidance_controller:
+ Contains the wall avoidance PID controller and has a frequency of 3.75 Hz, since this module uses the values from finke_model_sonsors.
+* finken_model_system:
+ Contains both the height controler and as well as telemetry. It has a frequency of 30 Hz.
+* float_controller:
+ Contains the acceleration calculation. It has been implemented, but not used (see [[future work]]).
