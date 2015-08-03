@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[[Hardware]]**
+
 **[[Model]]**
 
 **[[Simulation]]**
