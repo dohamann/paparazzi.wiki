@@ -28,8 +28,8 @@ The quadcopter will maintain a constant height. Therefore motors should generate
 
 :<math> a_z = g </math>
 Let tanA = tan(pitch) and tanB = tan(roll), then: <br>
-:<math> x-axis:\:a_x = a_z * tanA = g * tanA </math>
-:<math> y-axis: a_y = a_z * tanB = g * tanB </math>
+:<math> x-axis:\:\: a_x = a_z * tanA = g * tanA </math>
+:<math> y-axis:\: \: a_y = a_z * tanB = g * tanB </math>
 Therefore, as long as the robot maintains constant height, acceleration in x and y can be directly manipulated by pitch and roll. This allows the flight control to be divided in two significantly simpler tasks:  <br>
 1. Vertical control  <br>
 This task can be solved via simple PID (or PD) controller: adjust throttle according to the difference between current and desired height.  <br>
