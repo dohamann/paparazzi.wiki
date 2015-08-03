@@ -56,7 +56,8 @@ The motor has hardly any influence on the sensor.
 In order to make more measurements with the ultrasonic sensors the frequency was raised up to 12 hertz for all 4 sensors. So for 1 sensor we measure with 3 hertz.
 
 ##Hanging
-From time to time the sonar stopped with the measurement and gave back a fixed value of a measure. This was fixed by Christoph through fixing the driver. So the sonar works, but the telemetry stops working from time to time and was not fixed.
+From time to time the sonar stopped with the measurement and gave back a fixed value of a measure. This was fixed by Christoph through fixing the driver.
+Also the telemetry stopped working from time to time, but this was also fixed by Christoph. 
 
 ##Default value
 The ultrasonic sensor can measure up to 765 cm and if no value can be measured the value 765 will be taken. This is a problem, because this can end up in spikes in the measurement. The result without filtering this would be an unstable flight behavior. So the value 765 will be ignored and the valid measurement from the 
