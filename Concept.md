@@ -24,7 +24,7 @@ The new thrust is calculated from the current error (_e_), the errors of the las
 
 The resulting formula looks like this:
 
-1.411765 _t1_ - 0.411765 _t2_ + 214.712418_e_ - 423.516339_e1_ + 208.830065_e2_.
+1.411765*_t1_ - 0.411765*_t2_ + 214.712418*_e_ - 423.516339_e1_ + 208.830065_e2_.
 
 This PID controller has been developed by Christoph Pahlke.
 
