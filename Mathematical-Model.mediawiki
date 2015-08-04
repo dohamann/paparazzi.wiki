@@ -25,7 +25,9 @@ The quadcopter will maintain a constant height. Therefore motors should generate
 :<math>F_z = G </math>
 
 This can be reshaped to 
+
 <math>a_z * m = g * m </math> 
+
 where <math>a_z</math> is the angle that shows the inclination of the z-axis , m is the mass of the quadrocopter and g is the gravitational acceleration.
 
 Also it can be reshaped to
