@@ -28,7 +28,7 @@ Which can be rewritten as:<br> <br>
 
 <math>a_z * m = g * m </math> 
 
-Where <math>a_z</math> is the angle that shows the inclination of the z-axis , m is the mass of the quadrocopter and g is the gravitational acceleration. The above equation can be simplified to the:<br>
+Where <math>a_z</math> is the angle that shows the inclination of the z-axis , m is the mass of the quadrocopter and g is the gravitational acceleration. The above equation can be simplified to:<br>
 
 :<math> a_z = g </math>
 Let tanA = tan(pitch) and tanB = tan(roll), then : <br> <br>
