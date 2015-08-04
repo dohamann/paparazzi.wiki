@@ -14,8 +14,11 @@ The goal of the float controller was to reduce movement of the quadrocopter on t
 
 It already exists an implementation for this, but is unreliable and unstable because of the inaccurate sensors.
 As the float controller tries to set the velocities vx and vy to 0 it has to somehow measure the those.
-The current version of the quadrocopter has an inertial sensor which could integrate the acceleration to obtain the velocity. But that approach would not be long-time stable. Alternatively the velocity can be approximated as the difference in distance between to timesteps as measured by the sonars. Additionally when calculating the velocity for an axis the sonar on the side with the lower current distance was used as the sensors have higher accuracy at small distances. 
+The current version of the quadrocopter has an inertial sensor which could integrate the acceleration to obtain the velocity. But that approach would not be long-time stable.
+
+Alternatively the velocity can be approximated as the difference in distance between to timesteps as measured by the sonars. Additionally when calculating the velocity for an axis the sonar on the side with the lower current distance was used as the sensors have higher accuracy at small distances. 
 Though this slightly stabilised idle drifting, it disturbed the motion of the copter even more when it became more active.
+
 This may be accounted for the sonars being generally quite inaccurate and also measuring higher distances when the quadrocopter flies at an angle.
 
 Update:
