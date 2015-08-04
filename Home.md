@@ -8,7 +8,7 @@ As a part of swarm intelligent software project, the task has been defined to de
 + [Hardware](wiki/Hardware)
   + Sensors
   + Motors
-+ [Mathematical Model](wiki/Model)
++ [Mathematical Model](wiki/Mathematical Model)
   + Variables and definitions
   + Task simplification
   + Additional considerations
