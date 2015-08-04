@@ -24,14 +24,11 @@ In the same manner: '''tanB, sinB, cosB''' for roll.
 The quadcopter will maintain a constant height. Therefore motors should generate such force F, that its z-component should be equal to the gravitational force (G).  
 :<math>F_z = G </math>
 
-This can be reshaped to 
-
+Which can be rewritten as a:  
 
 <math>a_z * m = g * m </math> 
 
-where <math>a_z</math> is the angle that shows the inclination of the z-axis , m is the mass of the quadrocopter and g is the gravitational acceleration.
-
-Also it can be reshaped to
+Where <math>a_z</math> is the angle that shows the inclination of the z-axis , m is the mass of the quadrocopter and g is the gravitational acceleration. The above equation can be simplified to the:
 
 :<math> a_z = g </math>
 Let tanA = tan(pitch) and tanB = tan(roll), then : <br> <br>
