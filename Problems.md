@@ -6,10 +6,15 @@ Update:
 The construction foil was changed to bathroom curtains. However the distance of 70 cm to the wall will still be kept in order to avoid the wall.
 
 #Take off
-The problem is that the infrared sensor, which should measure the height would not work when the quadrocopter is on the ground. Correct measurements are only expected over a height of 15 cm.
-This problem is solved by ignoring the infrared sensor and use an fixed throttle for a small time and then starting the measurement and use the controller.
+Correct infrared measurements are only to be expected over a height of 20 cm. Additionally, because of the input angle of the sonars, it is possible for them to detect the ground while standing on the floor.  Hence, height control and wall avoidance can only work reliable at a certain height. That means, that starting the copter needs a separate routine. 
 
-Sonar sensors should only be trusted over a certain height, too. Because of their measurement angle, it is possible for them to measure the floor while standing. Therefore, automatic wall avoidance is ignored during take off and should be done manually.
+This is done by using a fixed throttle for 4s, while avoiding walls manually. 
+
+##Windup
+
+If the height controller runs during take off and is not able to decrease his error (since his output is ignored), it is possible, that the integral part grows too large. At the point of switching to the autonomous navigation, the high integral part causes the copter to jump to ceiling.
+
+It is possible to reset the controller before switching to autonomous navigation. This could cause the problem of a high derivative part. If the thrust jumpes from zero to any higher value, the controller believes in a fast rise. It will lower its thrust, which causes the copter to crash into the ground. Therefore, only the integral part should be resetted, not the derivative part.
 
 # Sonar
 ## Analysis of the sonar
