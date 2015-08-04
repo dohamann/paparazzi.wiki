@@ -14,11 +14,10 @@ This model is based on three dimensions and all terms and definitions will be in
 **Main angle: '''yaw (gamma)'''  <br>
 **Corresponding directions: '''up, down'''  <br>
 
-Pitch, roll and yaw are known as alpha, beta and gamma, respectively. Therefore, a simple naming scheme can be imposed on variables corresponding to triangular functions, e.g.: 
-tan(pitch) = tan(alpha), or '''tanA''' for short (similarly: '''sinA, cosA''').  
+Pitch, roll and yaw are known as alpha, beta and gamma, respectively. Therefore, a simple naming scheme can be imposed on variables corresponding to triangular functions, e.g.:  
+'''tanA''' stands for tan(pitch) = tan(alpha), similarly: '''sinA, cosA'''.  
 In the same manner: '''tanB, sinB, cosB''' for roll.  
-Rotations along the main angles are directly related to the x-, y- and z-components of acceleration. Thus, the axes themselves can be used for naming variables, e.g.:  
-pitch affects the x-component of acceleration (a_x), hence tan(pitch) can be marked as '''tanX'''.  
+  
 
 == Task simplification ==
 
@@ -41,9 +40,9 @@ The same holds for y-axis. <br>
 
 * PID and PD controllers:  
 : In certain cases it is desirable to limit the possible output range of a PID controller. E.g., limit the throttle correction from -30 to 30, as higher values may be harmful to the motors. This may cause an [https://en.wikipedia.org/wiki/Integral_windup integral windup] if the controller uses I-component. This implies the introduction of a method to set boundaries for output values and automatically reset the I-coefficient to 0. Another point of consideration are derivatives. If the output function is clipped, e.g.:
-: ......  min, if x < min  
-:<math> f(x) = x,\:\: \:\:if \:\: \:\:min <= x \:\:< max </math> 
-: ......  max, if max <= x  
+:<math> f(x) = min,\:\: \:\:if \:\: \:\:x <= min </math>
+:<math> f(x) = x,\:\: \:\:if \:\: \:\:min < x \:\:< max </math> 
+:<math> f(x) = max,\:\: \:\:if \:\: \:\:x >= max </math> 
 : then it has no derivative in the points x = min and x = max. Instead of clipping, the output is to be approximated via a sigmoid function.  
 * Decimal point arithmetic:  
 : Under the current circumstances floating-point arithmetic operations on the embedded hardware may be significantly time consuming. This poses a risk to hinder the overall performance of the system. In order to avoid this, all values can be converted to integers.
