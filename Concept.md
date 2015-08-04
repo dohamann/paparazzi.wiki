@@ -36,6 +36,6 @@ In order to manage different components of the project, following modules and th
 * wall_avoidance_controller:
  Contains the wall avoidance PID controller and has a frequency of 3.75 Hz, since this module uses the values from finke_model_sonsors.
 * finken_model_system:
- Contains both the height controler and as well as telemetry. It has a frequency of 30 Hz.
+ Contains both the height controler and as well as telemetry. Due to design of height controller, the frequency of this module has been set to 30 Hz.
 * float_controller:
  Contains the acceleration calculation. It has been implemented, but not used (see [[future work]]).
