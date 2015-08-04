@@ -29,7 +29,7 @@ In best case scenarios, the sensors would always measure about 3 cm less then ex
 
 ### Measurement angle
 
-In all measured distances, the sonar was able to identify obstacles as far as 20 cm (?) to the left and right of the sensor.
+In all measured distances, the sonar was able to identify obstacles as far as 25 cm to the left and right of the sensor.
 
 It seems, as if sonar waves only return after hitting an obstacle at 90°, which was possible with angles at about 40°.
 
