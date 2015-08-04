@@ -8,16 +8,18 @@ Currently, such a battery compensation can be found in finken_model_actuators. T
 This method is currently not perfect, so that there are still distinct differences in the thrust with different battery voltages. Future work should improve the compensation.
 
 ## Float Controller
-The goal of the float controller should be to measure the acceleration for the X- and Y-axis of the quadrocopter. It already exists an implementation for this, but it does not work, because the hardware is not good enough.
+When avoiding the collision with a wall old versions of the algorithm would make a hard turn by accelerating in the opposite direction but without slowing the quadrocopter down afterwards. This resulted in the copter getting faster after every turn until it was to fast to react timely.
 
-The approach was to use a PID controller in order to calculate the acceleration for the X- and Y-axis. Where are the sonar at the front and back are used to calculate the X-axis acceleration and the left and right sonar are used for the Y-axis acceleration calculation.
+The goal of the float controller was to reduce movement of the quadrocopter on the x and y-axis too nearly standing still (hence float). That may have stabilised the idle drift of sub-optimally calibrated copters and more importantly slowed the copter down after an evasion.
 
-In order to get the acceleration for example for the X-axis first the velocity is calculated. The highest newest measured distance among the front or back sensor is taken. From this value the old measurement value is subtracted, so the old front measurement or old back measurement, whichever is the higher will be taken here. 
-
-If the acceleration is given it could be calculated where the quadrocopter would be some seconds in the future. So a better wall avoidance could maybe reached.
+It already exists an implementation for this, but is unreliable and unstable because of the inaccurate sensors.
+As the float controller tries to set the velocities vx and vy to 0 it has to somehow measure the those.
+The current version of the quadrocopter has an inertial sensor which could integrate the acceleration to obtain the velocity. But that approach would not be long-time stable. Alternatively the velocity can be approximated as the difference in distance between to timesteps as measured by the sonars. Additionally when calculating the velocity for an axis the sonar on the side with the lower current distance was used as the sensors have higher accuracy at small distances. 
+Though this slightly stabilised idle drifting, it disturbed the motion of the copter even more when it became more active.
+This may be accounted for the sonars being generally quite inaccurate and also measuring higher distances when the quadrocopter flies at an angle.
 
 Update:
-A flow sensor was added and this could maybe help to calculate the acceleration. This new hardware is not considered because this was added at the end of the project to the quadrocopter.
+A flow sensor was experimentally added to one of the FINken which should obtain a better velocity measurement. This new hardware is not considered because this was added at the end of the project to the quadrocopter.
 
 ## Float to Int
 The problem is that decimal point arithmetic operations can be time consuming on the embedded hardware. Right now only the simulation uses float to integer conversion. In the future the float to integer conversion could also implemented for the hardware in order to be more time efficient.
