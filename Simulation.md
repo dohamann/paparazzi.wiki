@@ -19,18 +19,6 @@ There are additional comments included in the code in order to make the porting 
 
 ## Interpreting the code  
 
-### Global variables / constants
-
-_MAX_PROXY_DIST and _MAX_IR_DIST - use to define the maximal measurable distance from sonar and IR sensors.  
-_TOLERABLE_PROXY_DIST - if the finken approaches any obstacle closer than this distance, a collision avoidance procedure will be activated.  
-_FLIGHT_HEIGHT - the desired height which the quadcopter will attempt to maintain.  
-_MIN_HEIGHT - the minimal altitude during the take-off. Once it is achieved, all remaining strategies (including collision avoidance and sonar data) may be activated.  
-_TIME_FROM_START, _UPDATE_RATE_COEFF, tickCounter - variables used to simulate lower frequency. Currently v-rep has a problem with frequencies different from the default one (50ms update interval). In order to simulate correctly the behavior of the system under lower update rates, a simple counter can be utilized: always increment by 1 and apply the modulo division with base _UPDATE_RATE_COEFF. If the result is 0, execute the program logic (sensing or actuation), otherwise continue to next iteration.  
-proxyDist, oldProxyDist - state variables. Arrays used to store sonar readings.  
-irDist, oldIRDist - state variables. Used to store IR sensor readings.  
-controllerMode - defines what collision avoidance strategy should be simulated (one scene can be easily reused to simulate different scenarios). Set to _CModeLinear (very basic solution) or  _CModeDirectPID (corresponds to the practical solution of this project).  
-proxyHandles and irHandle - store handles for the respective sensors.  
-
 ### Actuation
 
 1. Check the current state of the counter. According to frequency adjustment, may skip the following steps.  
@@ -44,19 +32,7 @@ proxyHandles and irHandle - store handles for the respective sensors.
 ### Sensing
 
 1. Check the current state of the counter. According to frequency adjustment, may skip the following steps.  
-2. Evaluate trigonometric functions of the roll and pitch.  
-3. For every sonar sensor get current reading and adjust the value via cosX or cosY.  
-4. Similar for IR distance, use tanX and tanY.  
-
-### Utilities
-
-newPIDController (p, i, d, errorScaleCoeff, pidScaleCoeff) - constructor for PID controller. In order to avoid float arithmetic (which can be dangerously slow), two scaling coefficients are added: pidScaleCoeff is with regard to the p, i and d coefficients (e.g. 0.6, 0.8, 0.4, which should be multiplied by 10 to convert to integers). In order to avoid rounding errors, errorScaleCoeff is used.  
-pS, iS, dS - scaled p, i and d coefficients.  
-setMinMax() - set mix and max to scaled boundaries. Also sets the integral to 0.  
-adjust() - evaluate a correction output based on a scaled up error and coefficients. The result is scaled down to avoid inconsistency.  
-getUpdateRateCoeff() - centralized source of configuration. Returns how many times the default update rate has to be slowed down.  
-getAsInt() - returns an int from any float.  
-getScaleCoeff() - centralized source of configuration. Returns what scaling should be applicable.  
-getScalePIDCoeff() - similar, regards only the p, i and d coefficients.  
-getAsIntScaled() - multiply the (float) feed by a scale. Then convert result to integer.  
-getRealValue() - the reverse operation: turn an integer value back to float, according to the scaling coefficients.   
+2. Evaluate trigonometric functions of the roll and pitch if precise values are required.  
+3. For every sonar sensor get current reading. Adjust the value via cosA or cosB if precise values are required.  
+4. Similar for IR distance, use tanA and tanB if precise values are required.  
+ 
