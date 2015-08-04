@@ -21,8 +21,10 @@ In the same manner: '''tanB, sinB, cosB''' for roll.
 
 == Task simplification ==
 
-The quadcopter will maintain a constant height. Therefore motors should generate such force F, that its z-component should be equal to the gravitational force.  
+The quadcopter will maintain a constant height. Therefore motors should generate such force F, that its z-component should be equal to the gravitational force (G).  
 :<math>F_z = G </math>
+
+This can be reshaped to
 :<math>a_z * m = g * m </math>
 
 :<math> a_z = g </math>
