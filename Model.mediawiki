@@ -14,8 +14,8 @@ This model is based on three dimensions and all terms and definitions will be in
 **Main angle: '''yaw (gamma)'''  <br>
 **Corresponding directions: '''up, down'''  <br>
 
-Pitch, roll and yaw are known as alpha, beta and gamma, respectively. Therefore, a simple naming scheme can be imposed on variables corresponding to triangular functions, e.g.:  
-'''tanA''' stands for tan(pitch) = tan(alpha), similarly: '''sinA, cosA'''.  
+Pitch, roll and yaw are known as alpha, beta and gamma, respectively. Therefore, a simple naming scheme can be imposed on variables corresponding to triangular functions, e.g.:  <br>
+'''tanA''' stands for tan(pitch) = tan(alpha), similarly: '''sinA, cosA'''.  <br>
 In the same manner: '''tanB, sinB, cosB''' for roll.  
   
 
