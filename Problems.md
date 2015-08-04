@@ -1,9 +1,9 @@
 # Environment
-The draft, produced by the rotors of the quadrocopter, blows the construction foil of our arena backwards, but not the safety net. However the measured distance is the one of the construction foil. So the quadrocopter flies into the net. Right now it is solved that is trying to maintain a distance of 100 cm from the wall. This way a 
+The draft, produced by the rotors of the quadrocopter, blows the construction foil of our arena backwards, but not the safety net. However the measured distance is the one of the construction foil. So the quadrocopter flies into the net. Right now it is solved that is trying to maintain a distance of 70 cm from the wall. This way a 
 collision with the net can be delayed, but not completely prevented. In the future maybe the building foil will be changed to bathroom curtains.
 
 Update:
-The construction foil was changed to bathroom curtains. However the distance of 100 cm to the wall will still be kept in order to avoid the wall.
+The construction foil was changed to bathroom curtains. However the distance of 70 cm to the wall will still be kept in order to avoid the wall.
 
 #Take off
 The problem is that the infrared sensor, which should measure the height will not work when the quadrocopter is on the ground. Correct measurements are only to be expected over a height of 15 cm.
