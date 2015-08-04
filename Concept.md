@@ -4,6 +4,17 @@ A proportional-integral-derivative controller (PID controller) is a control loop
 
 The PID controller algorithm involves three separate constant parameters, and is accordingly sometimes called three-term control: the proportional, the integral and derivative values, denoted P, I, and D. Simply put, these values can be interpreted in terms of time: P depends on the present error, I on the accumulation of past errors, and D is a prediction of future errors, based on current rate of change. The weighted sum of these three actions is used to adjust the process via a control element such as the position of a control valve, a damper, or the power supplied to a heating element. <sup>[1](https://en.wikipedia.org/wiki/PID_controller)</sup>
 
+## Implementation
+
+Each of the four sonars of the copter is connected with one pid controller. The _error_ is therefore defined by the difference between the sensors current measurment and the desired target distance to walls.
+
+The past errors are contained within a ring buffer of six elements. The _integral_ value is calculated by the addition of these errors, multiplied with the duration of one time step.
+
+The _derivative_ value is calculated from the change of the last to the current error, divided by the duration of one time step.
+
+The pid result is then defined by _error_ * P + _integral * I + derivative * D.
+
+
 ## Implementation - generally
 * P - present error:
 
