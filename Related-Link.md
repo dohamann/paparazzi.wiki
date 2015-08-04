@@ -14,4 +14,4 @@
 | Float Controler | Raziyeh Ghassemi, Dominik Hamann|
 | Battery compensation | Miroslav Slavchev , Daniel Thyen |
 | Presentation | Dominik Hamann, Daniel Thyen|
-| Paparparazzi Wiki (Dokumentation)| Everyone |
+| Paparazzi Wiki (Dokumentation)| Everyone |
