@@ -20,7 +20,9 @@ P was assigned with 2.5, and D with 0.2, which was chosen through tests.
 # Height controller
 In order to achieve a robust flight an special type of PID controller has been used, which considers also the time delay. The infrared sensor in the copter is used to measure the height of copter. The controller has been designed through loop sharing process.
 
-The new thrust is calculated from the current error (_error\_z\_k_), the errors of the last two iterations (_error\_z\_k\_dec1_ and _...dec2_) and the calculated thrusts from the last two iterations. 
+The new thrust is calculated from the current error (_error\_z\_k_), the errors of the last two iterations (_error\_z\_k\_dec1_ and _...dec2_) and the calculated thrusts(_thrust\_k\_dec1_ and _...dec2_) from the last two iterations. 
+
+The resulting formula looks like this:
 
 1.6552 * thrust_k_dec1 - 0.6552 * thrust_k_dec2 + 209.0553 * error_z_k - 413.7859 * error_z_k_dec1 + 204.7450 * error_z_k_dec2;
 
