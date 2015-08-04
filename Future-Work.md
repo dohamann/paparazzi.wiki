@@ -1,4 +1,4 @@
-# Any unresolved issues
+# Unresolved issues
 In every project, it can be possible that some issues could not be completely resolved or even be proceed at all, which may be caused through the time limit or less priority of this issues due to subject of the project. However, completely resolving or proceeding these issues would improve the project and in the case of this project could cause more stable flight behaviour. Accordingly, in the following a list of issues, which could be improved or  supplemented, are mentioned.
 ## Battery compensation
 The lower the voltage of the finkens battery gets, the weaker the rotors twists. To maintain a constant thrust, is therefore usefull to compensate the voltage loss with higher rotor input.
@@ -22,7 +22,7 @@ A flow sensor was added and this could maybe help to calculate the acceleration.
 ## Float to Int
 The problem is that decimal point arithmetic operations can be time consuming on the embedded hardware. Right now only the simulation uses float to integer conversion. In the future the float to integer conversion could also implemented for the hardware in order to be more time efficient.
 
-# Several safety routines
+# Safety routines
 - If the quadrocopter flies into the security net the quadrocopter sill wants to rotate the rotors in order to fly. So right now the quadrocopter must be stopped with the kill switch of the remote control. So an safety routine to stop the rotors when one or rotors can not rotate would be good.
 
 - It is not possible to control the quadrocopter when the battery voltage to low. Also when the voltage of the battery is to low it can damage the battery. So it would good if the quadrocopter can land safely on its own when the voltage of the battery is low.
