@@ -24,7 +24,9 @@ The new thrust is calculated from the current error (_e_), the errors of the las
 
 The resulting formula looks like this:
 
-1.6552 * _t1_ - 0.6552 * _t2_ + 209.0553 * _e_ - 413.7859 * _e1_ + 204.7450 * _e2_;
+1.6552 * _t1_ - 0.6552 * _t2_ + 209.0553 * _e_ - 413.7859 * _e1_ + 204.7450 * _e2_.
+
+**TODO: Different parameters!**
 
 #Modules
 In order to manage different components of the project, following modules and their corresponding frequencies have been defined:  
