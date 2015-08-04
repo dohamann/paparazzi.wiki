@@ -4,4 +4,6 @@
 
 https://www.youtube.com/watch?v=TW9uj83Vq-0
 
-<iframe src="https://www.youtube.com/watch?v=TW9uj83Vq-0" width="640" height="385" frameborder="0"></iframe>
+[[youtube-{TW9uj83Vq-0}-{688}x{387}]]
+
+[![Everything Is AWESOME](http://i.imgur.com/Ot5DWAW.png)](https://www.youtube.com/watch?v=TW9uj83Vq-0 "Everything Is AWESOME")
