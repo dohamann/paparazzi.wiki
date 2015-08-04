@@ -66,7 +66,7 @@ In order to raise the measurement frequency it has also tried to get the measure
 
 ##Freeze
 Sometimes the sonar stopped the measurement and gave back a fixed value. This was repaired by Christoph Steup through fixing the driver.
-Also the telemetry stopped working from time to time, but this was also fixed by Christoph. 
+Also the telemetry stopped working from time to time, but this was also fixed by Christoph Steup. 
 
 ##Default value
 The ultrasonic sensor can measure up to 765 cm. If no object is detected, the maximum value (765) will be returned. This is a problem, because it can end up in spikes in the measurement. Without any filter, this could result in unstable flight behaviour. Therefore the value 765 will be ignored and the value from the previous measurement will be taken.
