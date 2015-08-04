@@ -9,8 +9,8 @@
 + **4 &rarr;**
 
 #Motors
-+ **3 &rarr;** 4x Ultrasonic sensores for each direction
- + control board 
++ **3 &rarr;** control board
+ +  
 
-+ **2 &rarr;**
- + motors 
++ **2 &rarr;** motors 
+ + 
