@@ -14,6 +14,9 @@ The _derivative_ value is calculated from the change of the last to the current 
 
 The pid result is then defined by _error_ * P + _integral_ * I + _derivative_ * D.
 
+P = 2.5
+I = 0
+D = 0.2
 
 ## Implementation - generally
 * P - present error:
