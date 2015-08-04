@@ -2,7 +2,7 @@
 
 **[[Hardware]]**
 
-**[[Model]]**
+**[[Mathematical Model]]**
 
 **[[Simulation]]**
 
