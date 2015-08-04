@@ -6,7 +6,7 @@ Update:
 The construction foil was changed to bathroom curtains. However the distance of 70 cm to the wall will still be kept in order to avoid the wall.
 
 #Take off
-The problem is that the infrared sensor, which should measure the height will not work when the quadrocopter is on the ground. Correct measurements are only to be expected over a height of 15 cm.
+The problem is that the infrared sensor, which should measure the height would not work when the quadrocopter is on the ground. Correct measurements are only expected over a height of 15 cm.
 This problem is solved by ignoring the infrared sensor and use an fixed throttle for a small time and then starting the measurement and use the controller.
 
 Sonar sensors should only be trusted over a certain height, too. Because of their measurement angle, it is possible for them to measure the floor while standing. Therefore, automatic wall avoidance is ignored during take off and should be done manually.
