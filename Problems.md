@@ -65,7 +65,3 @@ Also the telemetry stopped working from time to time, but this was also fixed by
 
 ##Default value
 The ultrasonic sensor can measure up to 765 cm. If no object is detected, the maximum value (765) will be returned. This is a problem, because it can end up in spikes in the measurement. Without any filter, this could result in unstable flight behaviour. Therefore the value 765 will be ignored and the value from the previous measurement will be taken.
-
-#Synchronization of the modules
-
-???
