@@ -26,6 +26,7 @@ The resulting formula looks like this:
 
 1.6552 * _t1_ - 0.6552 * _t2_ + 209.0553 * _e_ - 413.7859 * _e1_ + 204.7450 * _e2_.
 
+This PID controller has been developed by Christoph Pahlke.
 **TODO: Different parameters!**
 
 #Modules
