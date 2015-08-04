@@ -1,5 +1,5 @@
 # Any unresolved issues
-In every project, it can be possible that some issues could not be completely resolved or even be proceed at all, which may be caused throw the time limit or less priority of this issues due to subject of the project. However, completely resolving or proceeding these issues would improve the project and in the case of this project could cause more stable flight behaviour. Accordingly, in the following a list of issues, which could be improved or  supplemented, are mentioned.
+In every project, it can be possible that some issues could not be completely resolved or even be proceed at all, which may be caused through the time limit or less priority of this issues due to subject of the project. However, completely resolving or proceeding these issues would improve the project and in the case of this project could cause more stable flight behaviour. Accordingly, in the following a list of issues, which could be improved or  supplemented, are mentioned.
 ## Battery compensation
 The lower the voltage of the finkens battery gets, the weaker the rotors twists. To maintain a constant thrust, is therefore usefull to compensate the voltage loss with higher rotor input.
 
