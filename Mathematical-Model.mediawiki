@@ -17,8 +17,6 @@ This model is based on three dimensions and all terms and definitions will be in
 Pitch, roll and yaw are known as alpha, beta and gamma, respectively. Therefore, a simple naming scheme can be imposed on variables corresponding to triangular functions, e.g.:  <br>
 '''tanA''' stands for tan(pitch) = tan(alpha), similarly: '''sinA, cosA'''.  <br>
 In the same manner: '''tanB, sinB, cosB''' for roll.  
-  
-
 == Task simplification ==
 
 The quadcopter will maintain a constant height. Therefore motors should generate such force F, that its z-component should be equal to the gravitational force (G).  
