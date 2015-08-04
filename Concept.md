@@ -12,7 +12,7 @@ The past errors are contained within a ring buffer of six elements. The _integra
 
 The _derivative_ value is calculated from the change of the last to the current error, divided by the duration of one time step.
 
-The pid result is then defined by <math>_error_ * P + _integral_ * I + _derivative_ * D = result</math> .
+The pid result is then defined by <math>error * P + integral * I + derivative * D = result</math> .
 
 
 ## Implementation - generally
