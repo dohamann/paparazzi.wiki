@@ -1,6 +1,6 @@
 ![](https://github.com/dohamann/paparazzi/blob/master/image/lowHardware.jpg)
 #Sensors
-+ **1 &rarr;** 4x Ultrasonic sensores for each direction
++ **1 &rarr;** 4x Ultrasonic Sensores for each direction
  + Type of the sensor: Maxbotix I2CXL-MaxSonar-EZ0 (see [Datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf)) 
  + I2C addresses: 0x71, 0x72, 0x73, 0x74
  + Range: 25-765cm, objects closer than 25 cm range as 25 cm.
@@ -11,7 +11,7 @@
  + Measuring distance: 20 to 150 cm
 
 #Motors
-+ **2 &rarr;** Brushless electric motor for multi-rotor aircraft 
++ **2 &rarr;** Brushless Electric Motor for Multi-Rotor Aircraft 
  +  Type: T-Motor MT1306 3100KV 2.0 
 
 + **3 &rarr;** Brushless Sensorless Motor Speed Controller 
