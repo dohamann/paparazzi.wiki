@@ -34,8 +34,8 @@ As a part of swarm intelligent software project, the task has been defined to de
 
 
 #Team Member
-* Raziyeh Ghassemi
 * Dominik Hamann
+* Raziyeh Ghassemi
 * Jan Sabsch
 * Miroslav Slavchev
 * Daniel Thyen
