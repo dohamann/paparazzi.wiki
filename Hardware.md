@@ -11,8 +11,9 @@
  + Measuring distance: 20 to 150 cm
 
 #Motors
++ **2 &rarr;** Brushless electric motor for multi-rotor aircraft 
+ +  Type: T-Motor MT1306 3100KV 2.0 
+
 + **3 &rarr;** Brushless Sensorless Motor Speed Controller 
  + Type: BL-Heli Speedcontroller: XP-7A (see [Datasheet] (http://www.nanoheli.net/nanoheli/uploads/tx_cdtdownloads/7A-ESC-V2_2-27-09-2009.pdf)) 
 
-+ **2 &rarr;** Brushless electric motor for multi-rotor aircraft 
- +  Type: T-Motor MT1306 3100KV 2.0 
