@@ -27,7 +27,7 @@ As a part of swarm intelligent software project, the task has been defined to de
 +  [Future Work](wiki/Future Work)
   + Stable, softer flight behaviour
   + Several safety routines
-+  [Related Link](wiki/Additional Information)
++  [Additional Information](wiki/Additional Information)
   + Work Distribution
   + Videos
 
