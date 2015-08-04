@@ -60,12 +60,12 @@ Result:
 The motor has hardly any influence on the sensor.
 
 ##Frequency
-In order to make more measurements with the ultrasonic sensors the frequency was raised up to 12 hertz for all 4 sensors. So for 1 sensor we measure with 3 hertz.
+In order to get more measurements from the ultrasonic sensors the frequency was raised up to 12 hertz for all 4 sensors. That is, we got a measurement for each sensor with 3 hertz.
 
-Also to mention is that it was tried to use the 2 opposing sensors in order to raise the measurement frequency. It turned out, that those sensors still influence each other, which results in wrong measurement. That is why this approach was rejected.
+In order to raise the measurement frequency it has also tried to get the measurement from two opposing sensors simultaneously. It turned out, that those sensors still influences each other, which causes wrong measurement. Therefor, this approach was rejected.
 
 ##Freeze
-From time to time the sonar stopped the measurement and gave back a fixed value. This was repaired by Christoph Steup through fixing the driver.
+Sometimes the sonar stopped the measurement and gave back a fixed value. This was repaired by Christoph Steup through fixing the driver.
 Also the telemetry stopped working from time to time, but this was also fixed by Christoph. 
 
 ##Default value
