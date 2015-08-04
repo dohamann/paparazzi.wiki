@@ -13,7 +13,7 @@ Sonar sensors should only be trusted over a certain height, too. Because of thei
 
 # Sonar
 ## Analysis of the sonar
-For the following tests this sonar sensor was used
+For the following tests this sonar sensor were used
 * 4x Maxbotix I2CXL-MaxSonar-EZ0 (see [Datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf))
 
    * I2C addresses: 0x71, 0x72, 0x73, 0x74
