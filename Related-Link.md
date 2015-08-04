@@ -10,7 +10,7 @@
 | Simulation  |    Miroslav Slavchev    |
 | Sonar - Analysis| Jan Sabsch, Daniel Thyen|
 | Sonar - Frequency | Raziyeh Ghassemi, Dominik Hamann |
-| PD Controller for Wall avoidence| Raziyeh Ghassemi, Dominik Hamann, Jan Sabsch, Daniel Thyen|
+| PD Controller for wall avoidance| Raziyeh Ghassemi, Dominik Hamann, Jan Sabsch, Daniel Thyen|
 | Float Controler | Raziyeh Ghassemi, Dominik Hamann|
 | Battery compensation | Miroslav Slavchev , Daniel Thyen |
 | Presentation | Dominik Hamann, Daniel Thyen|
