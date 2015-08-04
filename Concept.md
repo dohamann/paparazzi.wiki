@@ -7,10 +7,10 @@ The PID controller algorithm involves three separate constant parameters, and is
 ## Implementation - generally
 * P - present error:
 
-   * This is the current measurement from the sensor.
+   * This is the difference between the current measurement from the sensor and the desired target value.
 * I - past error:
 
-   * with the help of a ring buffer the past 6 values are getting saved and will be updated with each measurement.
+   * With the help of a ring buffer the past 6 values are getting saved and will be updated with each measurement.
 * D - prediction of future errors:
 
    * With the help of the past errors, form the I part, and an counter that counts the time the future error will be predicted.
