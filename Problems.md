@@ -5,7 +5,7 @@ collision with the net can be delayed, but not completely prevented. In the futu
 Update:
 The construction foil was changed to bathroom curtains. However the distance of 100 cm to the wall will still be kept in order to avoid the wall.
 
-#Take Off
+#Take off
 The problem is that the infrared sensor, which should measure the height will not work when the quadrocopter is on the ground. Correct measurements are only to be expected over a height of 15 cm.
 This problem is solved by ignoring the infrared sensor and use an fixed throttle for a small time and then starting the measurement and use the controller.
 
@@ -14,7 +14,7 @@ Sonar sensors should only be trusted over a certain height, too. Because of thei
 # Sonar
 ## Analysis of the sonar
 For the following tests this sonar sensor was used
-* 4x Maxbotix I2CXL-MaxSonar-EZ0 (([Datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf)))
+* 4x Maxbotix I2CXL-MaxSonar-EZ0 (see [Datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf))
 
    * I2C addresses: 0x71, 0x72, 0x73, 0x74
 
