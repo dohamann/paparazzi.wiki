@@ -22,7 +22,11 @@ Generally to get the result of controller the P, I and D parts added together in
 For each direction (front, right, back, left), there is an ultrasonic sensor on copter. For each sensor the PID controller will be calculated separately. Regarding to multiple tests a safe distance to achieve avoiding the collision of quadrocopter with an object has been defined, which is 100 cm. If an Objects is detected in distance closer than 100 cm, the quadrocopter starts to move away from it. This happens with the help of changing the set points of the angles alpha and beta, where these two angles describe how the quadrocopter positions in the air regarding to the X- and Y-axis. Notice that X-axis is horizontal and Y-axis is vertical.
 
 # Height controller
-In order to achieve a robust flight an special type of PID controller has been used, which considers also the time delay. The infrared sensor in the copter is used to measure the height of copter. The controller has been designed through loop sharing process.  
+In order to achieve a robust flight an special type of PID controller has been used, which considers also the time delay. The infrared sensor in the copter is used to measure the height of copter. The controller has been designed through loop sharing process.
+
+The new thrust is calculated from the current error (_error\_z\_k_), the errors of the last two iterations and the calculated thrusts from the last two iterations. 
+
+1.6552 * thrust_k_dec1 - 0.6552 * thrust_k_dec2 + 209.0553 * error_z_k - 413.7859 * error_z_k_dec1 + 204.7450 * error_z_k_dec2;
 
 #Modules
 In order to manage different components of the project, following modules and their corresponding frequencies have been defined:  
