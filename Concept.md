@@ -9,7 +9,7 @@ Each of the four sonars of the copter is connected with one controller. Controll
 
 Since an exact distance to the wall is not necessary, we don't need the compensation for a systematic error. Hence, the integral value is not used.
 
-The error is therefore defined by the difference between the sensors current measurment and the desired target distance to walls. The desired target distance is 70 cm. Since the only requested movement is an evasive one, the error is restricted to be greater than zero. Therefore, walls don't cause any attraction to the copter.
+The error is therefore defined by the difference between the sensors current measurement and the desired target distance to walls. The desired target distance is 70 cm. Since the only requested movement is an evasive one, the error is restricted to be greater than zero. Therefore, walls don't cause any attraction to the copter.
 
 The derivative value is calculated from the change of the last to the current error, divided by the duration of one time step.
 
