@@ -6,32 +6,17 @@ The PID controller algorithm involves three separate constant parameters, and is
 
 ## Implementation
 
-Each of the four sonars of the copter is connected with one pd controller. Since an exact distance to the wall is not necessary, we don't need the compensation for a systematic error. Hence, the integral value is not used.
+Each of the four sonars of the copter is connected with one controller. Controllers of opposite sonars are weighted against each other, if both of them detect an obstacle. In a big enough arena, this should not happen.
 
-The _error_ is therefore defined by the difference between the sensors current measurment and the desired target distance to walls.
+Since an exact distance to the wall is not necessary, we don't need the compensation for a systematic error. Hence, the integral value is not used.
 
-The _derivative_ value is calculated from the change of the last to the current error, divided by the duration of one time step.
+The _error_ is therefore defined by the difference between the sensors current measurment and the desired target distance to walls. The desired target distance is 70 cm.
 
-The pd result is then defined by _error_ * P + _derivative_ * D.
+The _derivative_ value is calculated from the change of the last to the current error, divided by the duration of one time step. 
 
-P was assigned with 2.5, and D with 0.2.
+The pd result is then defined by _error_ * P + _derivative_ * D. It presents the angle, to which the copter shall tilt to change his speed.
 
-## Implementation - generally
-* P - present error:
-
-   * This is the difference between the current measurement from the sensor and the desired target value.
-* I - past error:
-
-   * With the help of a ring buffer the past 6 values are getting saved and will be updated with each measurement.
-* D - prediction of future errors:
-
-   * With the help of the past errors, form the I part, and an counter that counts the time the future error will be predicted.
-
-Connecting all parts:
-Generally to get the result of controller the P, I and D parts added together in an equation like a * P + b * I + c * D = result. Where a, b and c are used for weighting every error. These constants are determined by testing to see how they work the best together.
-
-# PID controller for collision avoidance
-For each direction (front, right, back, left), there is an ultrasonic sensor on copter. For each sensor the PID controller will be calculated separately. Regarding to multiple tests a safe distance to achieve avoiding the collision of quadrocopter with an object has been defined, which is 100 cm. If an Objects is detected in distance closer than 100 cm, the quadrocopter starts to move away from it. This happens with the help of changing the set points of the angles alpha and beta, where these two angles describe how the quadrocopter positions in the air regarding to the X- and Y-axis. Notice that X-axis is horizontal and Y-axis is vertical.
+P was assigned with 2.5, and D with 0.2, which was chosen through tests.
 
 # Height regulator
 In order to measure the height an infrared sensor is used. This axis vertical to the ground is the Z-axis.
