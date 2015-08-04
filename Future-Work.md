@@ -28,4 +28,3 @@ The problem is that decimal point arithmetic operations can be time consuming on
 - It is not possible to control the quadrocopter when the battery voltage to low. Also when the voltage of the battery is to low it can damage the battery. So it would good if the quadrocopter can land safely on its own when the voltage of the battery is low.
 
 - From time to time it happens that when the quadrocopter is started in idle mode not all rotors are rotating. If not all rotors rotate the balance at the Take Off is not given. This can be solved by increasing the thrust a little for a short time. So before the Take Off is started an safety routine could solve the problem.
-- !!! check out what happens if the connection to the remote control is lost !!!
