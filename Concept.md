@@ -6,19 +6,15 @@ The PID controller algorithm involves three separate constant parameters, and is
 
 ## Implementation
 
-Each of the four sonars of the copter is connected with one pid controller. The _error_ is therefore defined by the difference between the sensors current measurment and the desired target distance to walls.
+Each of the four sonars of the copter is connected with one pd controller. Since an exact distance to the wall is not necessary, we don't need the compensation for a systematic error. Hence, the integral value is not used.
 
-The past errors are contained within a ring buffer of six elements. The _integral_ value is calculated by the addition of these errors, multiplied with the duration of one time step.
+The _error_ is therefore defined by the difference between the sensors current measurment and the desired target distance to walls.
 
 The _derivative_ value is calculated from the change of the last to the current error, divided by the duration of one time step.
 
-The pid result is then defined by _error_ * P + _integral_ * I + _derivative_ * D.
+The pd result is then defined by _error_ * P + _derivative_ * D.
 
-P = 2.5
-
-I = 0
-
-D = 0.2
+P was assigned with 2.5, and D with 0.2.
 
 ## Implementation - generally
 * P - present error:
