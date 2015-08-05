@@ -28,7 +28,7 @@ A flow sensor was experimentally added to one of the FINken which should obtain 
 The problem is that decimal point arithmetic operations can be time consuming on the embedded hardware. Right now only the simulation uses float to integer conversion. In the future the float to integer conversion could also implemented for the hardware in order to be more time efficient.
 
 # Safety routines
-- If the quadrocopter flies into the security net the quadrocopter sill wants to rotate the rotors in order to fly. So right now the quadrocopter must be stopped with the kill switch of the remote control. So an safety routine to stop the rotors when one or rotors can not rotate would be good.
+- If the quadrocopter flies into the security net the quadrocopter still rotates its rotors. So right now the quadrocopter must be stopped manually with the kill switch of the remote control. A safety routine to automatically stop the rotors when one or more rotors can not rotate could prevent motor damage.
 
 - It is not possible to control the quadrocopter when the battery voltage to low. Also when the voltage of the battery is to low it can damage the battery. So it would good if the quadrocopter can land safely on its own when the voltage of the battery is low.
 
