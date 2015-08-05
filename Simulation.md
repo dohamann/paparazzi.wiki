@@ -1,3 +1,5 @@
+![](https://github.com/dohamann/paparazzi/blob/master/image/Simulation.gif)
+
 ## Set up v-rep
 + [Download](http://www.coppeliarobotics.com/downloads.html) the v-rep archive and unzip it.  
 + [Download](https://github.com/dohamann/paparazzi/blob/master/sim/utilitiesFun.lua) **utilitiesFun.lua** in the newly created directory. This will make the script file globally accessible from all scenes.  
