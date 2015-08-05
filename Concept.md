@@ -18,7 +18,7 @@ The pd result is then defined by error * P + derivative * D. It presents the ang
 P was assigned with 2.5, and D with 0.2, which was chosen through tests.
 
 # Height controller
-In order to achieve a robust flight an special type of PID controller has been used, which considers also the time delay. The infrared sensor in the copter is used to measure the height of copter. The controller has been designed through loop sharing process.
+In order to achieve a robust flight an special type of PID controller has been used, which considers also the time delay. The infrared sensor in the copter is used to measure the height of copter. The controller has been designed through <a href="http://www.goddardconsulting.ca/pid-control.html" title="Loop-Shaping">Loop-Shaping</a>  process.
 
 The new thrust is calculated from the current error (_e_), the errors of the last two iterations (_e1_ and _e2_) and the calculated thrusts(_t1_ and _t2_) from the last two iterations. 
 
