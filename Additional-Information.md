@@ -1,6 +1,10 @@
 # Videos
 
-[![Demo quadrocopter flight](http://share.gifyoutube.com/mLpGp5.gif)](https://www.youtube.com/watch?v=ijsPOXCBK_A&feature=youtu.be)
+Here can you see a 25 second autonomous flight of the quadrocpter.
+
+[![Demo quadrocopter flight](https://github.com/dohamann/paparazzi/blob/master/image/Quadrocopter_flight.gif)](https://youtu.be/585Bq7Y4Z40)
+
+
 
 # Work distribution
 
