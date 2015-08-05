@@ -4,6 +4,9 @@ Here can you see a 25 second autonomous flight of the quadrocpter.
 
 [![Demo quadrocopter flight](https://github.com/dohamann/paparazzi/blob/master/image/Quadrocopter_flight.gif)](https://youtu.be/585Bq7Y4Z40)
 
+Furthermore a video of a 73 second autonomous flight of the quadrocopter can be found here:
+
+https://www.youtube.com/watch?v=ijsPOXCBK_A
 
 
 # Work distribution
