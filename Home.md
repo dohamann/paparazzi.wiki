@@ -18,18 +18,20 @@ As a part of swarm intelligent software project, the task has been defined to de
   + Interpreting the code
 + [Concept](wiki/Concept)
   + PID controller
-  + Height regulator
+  + Implementation of the Wall Avoidance
+  + Height controller
   + Modules
 + [Problems](wiki/Problems)
   + Environment
   + Take Off
+  + Windup
   + Sonar
 +  [Future Work](wiki/Future Work)
-  + Stable, softer flight behaviour
-  + Several safety routines
+  + Unresolved issues
+  + Safety routines
 +  [Additional Information](wiki/Additional Information)
-  + Work Distribution
   + Videos
+  + Work distribution
 
 
 #Team Member
